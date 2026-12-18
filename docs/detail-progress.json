@@ -1,0 +1,918 @@
+{
+  "description": "議案「詳しい版」追加の進捗管理。週次更新で約20件ずつ、公式資料（議会報『いこま市議会のうごき』議事要旨・会議録）に基づく詳細を bills.json の detail に追加し、status を done にして再seedする。未公表の質疑は推測で書かない。",
+  "weeklyTarget": 20,
+  "total": 130,
+  "detailedDone": 13,
+  "items": [
+    {
+      "id": "r8-1rinji-001",
+      "sessionId": "r8-1rinji",
+      "number": "議案第1号",
+      "title": "専決処分につき承認を求めることについて（令和7年度生駒市一般会計補正予算（第6回））",
+      "status": "pending"
+    },
+    {
+      "id": "r8-1rinji-002",
+      "sessionId": "r8-1rinji",
+      "number": "撤回2号",
+      "title": "議案第2号令和7年度生駒市一般会計補正予算（第7回）の撤回について",
+      "status": "done"
+    },
+    {
+      "id": "r8-1rinji-003",
+      "sessionId": "r8-1rinji",
+      "number": "議案第3号",
+      "title": "令和7年度生駒市一般会計補正予算（第7回）",
+      "status": "done"
+    },
+    {
+      "id": "r8-2rinji-001",
+      "sessionId": "r8-2rinji",
+      "number": "報告第1号",
+      "title": "市長専決処分の報告について（損害賠償の額の決定及び和解について）",
+      "status": "pending"
+    },
+    {
+      "id": "r8-2rinji-002",
+      "sessionId": "r8-2rinji",
+      "number": "議案第4号",
+      "title": "令和7年度生駒市一般会計補正予算（第8回）",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-001",
+      "sessionId": "r8-3teirei",
+      "number": "報告第2号",
+      "title": "市長専決処分の報告について（変更契約の締結について）",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-002",
+      "sessionId": "r8-3teirei",
+      "number": "報告第3号",
+      "title": "市長専決処分の報告について（変更契約の締結について）",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-003",
+      "sessionId": "r8-3teirei",
+      "number": "議案第5号",
+      "title": "令和8年度生駒市一般会計予算",
+      "status": "done"
+    },
+    {
+      "id": "r8-3teirei-004",
+      "sessionId": "r8-3teirei",
+      "number": "議案第6号",
+      "title": "令和8年度生駒市介護保険特別会計予算",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-005",
+      "sessionId": "r8-3teirei",
+      "number": "議案第7号",
+      "title": "令和8年度生駒市国民健康保険特別会計予算",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-006",
+      "sessionId": "r8-3teirei",
+      "number": "議案第8号",
+      "title": "令和8年度生駒市後期高齢者医療特別会計予算",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-007",
+      "sessionId": "r8-3teirei",
+      "number": "議案第9号",
+      "title": "令和8年度生駒市下水道事業会計予算",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-008",
+      "sessionId": "r8-3teirei",
+      "number": "議案第10号",
+      "title": "令和8年度生駒市病院事業会計予算",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-009",
+      "sessionId": "r8-3teirei",
+      "number": "議案第11号",
+      "title": "令和7年度生駒市一般会計補正予算（第9回）",
+      "status": "done"
+    },
+    {
+      "id": "r8-3teirei-010",
+      "sessionId": "r8-3teirei",
+      "number": "議案第12号",
+      "title": "令和7年度生駒市国民健康保険特別会計補正予算（第3回）",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-011",
+      "sessionId": "r8-3teirei",
+      "number": "議案第13号",
+      "title": "令和7年度生駒市病院事業会計補正予算（第2回）",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-012",
+      "sessionId": "r8-3teirei",
+      "number": "議案第14号",
+      "title": "生駒市行政手続条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-013",
+      "sessionId": "r8-3teirei",
+      "number": "議案第15号",
+      "title": "生駒市法令遵守推進条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-014",
+      "sessionId": "r8-3teirei",
+      "number": "議案第16号",
+      "title": "生駒市監査委員条例等の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-015",
+      "sessionId": "r8-3teirei",
+      "number": "議案第17号",
+      "title": "生駒市職員定数条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-016",
+      "sessionId": "r8-3teirei",
+      "number": "議案第18号",
+      "title": "生駒市職員の勤務時間、休暇等に関する条例及び生駒市の一般職の職員の給与に関する条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-017",
+      "sessionId": "r8-3teirei",
+      "number": "議案第19号",
+      "title": "生駒市の一般職の職員の給与に関する条例及び生駒市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-018",
+      "sessionId": "r8-3teirei",
+      "number": "議案第20号",
+      "title": "生駒市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-019",
+      "sessionId": "r8-3teirei",
+      "number": "議案第21号",
+      "title": "生駒市国民健康保険税条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-020",
+      "sessionId": "r8-3teirei",
+      "number": "議案第22号",
+      "title": "生駒市手数料条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-021",
+      "sessionId": "r8-3teirei",
+      "number": "議案第23号",
+      "title": "生駒市介護保険条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-022",
+      "sessionId": "r8-3teirei",
+      "number": "議案第24号",
+      "title": "生駒市道路占用料に関する条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-023",
+      "sessionId": "r8-3teirei",
+      "number": "議案第25号",
+      "title": "生駒市消防団員等公務災害補償条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-024",
+      "sessionId": "r8-3teirei",
+      "number": "議案第26号",
+      "title": "生駒市火災予防条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-025",
+      "sessionId": "r8-3teirei",
+      "number": "議案第27号",
+      "title": "市道路線の認定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-026",
+      "sessionId": "r8-3teirei",
+      "number": "議案第28号",
+      "title": "市道路線の廃止について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-027",
+      "sessionId": "r8-3teirei",
+      "number": "議案第29号",
+      "title": "生駒市教育委員会委員の任命について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-028",
+      "sessionId": "r8-3teirei",
+      "number": "議案第30号",
+      "title": "生駒市家庭的保育事業等の設備及び運営に関する基準を定める条例及び生駒市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-029",
+      "sessionId": "r8-3teirei",
+      "number": "議案第31号",
+      "title": "生駒市国民健康保険税条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-030",
+      "sessionId": "r8-3teirei",
+      "number": "諮問第1号",
+      "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-031",
+      "sessionId": "r8-3teirei",
+      "number": "令和7年陳情第12号",
+      "title": "物価高騰に見合う年金額の改訂を求める意見書を要請する陳情書",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-032",
+      "sessionId": "r8-3teirei",
+      "number": "令和7年陳情第13号",
+      "title": "臓器移植に関わる不正な臓器取引や移植目的の渡航等を防止し、国民が知らずに犯罪に巻き込まれることを防ぐための環境整備等を求める意見書提出の陳情書",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-033",
+      "sessionId": "r8-3teirei",
+      "number": "令和7年陳情第14号",
+      "title": "中学生の水泳競技に関する環境整備を求める嘆願書",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-034",
+      "sessionId": "r8-3teirei",
+      "number": "令和7年陳情第15号",
+      "title": "高山第2工区に係る現行まちづくりプランの見直しに関する要請書",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-035",
+      "sessionId": "r8-3teirei",
+      "number": "令和7年陳情第16号",
+      "title": "令和8年度商工振興対策の充実に関する要望書",
+      "status": "pending"
+    },
+    {
+      "id": "r8-3teirei-036",
+      "sessionId": "r8-3teirei",
+      "number": "陳情第1号",
+      "title": "政党機関紙の庁舎内勧誘行為に関する陳情",
+      "status": "pending"
+    },
+    {
+      "id": "r8-4rinji-001",
+      "sessionId": "r8-4rinji",
+      "number": "報告第4号",
+      "title": "市長専決処分の報告について（損害賠償の額の決定について）",
+      "status": "pending"
+    },
+    {
+      "id": "r8-4rinji-002",
+      "sessionId": "r8-4rinji",
+      "number": "議案第32号",
+      "title": "専決処分につき承認を求めることについて（生駒市税条例の一部を改正する条例の制定について）",
+      "status": "pending"
+    },
+    {
+      "id": "r8-4rinji-003",
+      "sessionId": "r8-4rinji",
+      "number": "議案第33号",
+      "title": "専決処分につき承認を求めることについて（生駒市都市計画税条例の一部を改正する条例の制定について）",
+      "status": "pending"
+    },
+    {
+      "id": "r8-4rinji-004",
+      "sessionId": "r8-4rinji",
+      "number": "議案第34号",
+      "title": "専決処分につき承認を求めることについて（生駒市国民健康保険税条例の一部を改正する条例の制定について）",
+      "status": "pending"
+    },
+    {
+      "id": "r8-4rinji-005",
+      "sessionId": "r8-4rinji",
+      "number": "議案第35号",
+      "title": "生駒市監査委員の選任について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-5teirei-001",
+      "sessionId": "r8-5teirei",
+      "number": "報告第5号",
+      "title": "令和7年度生駒市一般会計繰越明許費繰越計算書",
+      "status": "pending"
+    },
+    {
+      "id": "r8-5teirei-002",
+      "sessionId": "r8-5teirei",
+      "number": "報告第6号",
+      "title": "令和7年度生駒市下水道事業会計予算繰越計算書",
+      "status": "pending"
+    },
+    {
+      "id": "r8-5teirei-003",
+      "sessionId": "r8-5teirei",
+      "number": "報告第7号",
+      "title": "令和7年度生駒市病院事業会計継続費繰越計算書",
+      "status": "pending"
+    },
+    {
+      "id": "r8-5teirei-004",
+      "sessionId": "r8-5teirei",
+      "number": "議案第36号",
+      "title": "令和8年度生駒市一般会計補正予算（第1回）",
+      "status": "pending"
+    },
+    {
+      "id": "r8-5teirei-005",
+      "sessionId": "r8-5teirei",
+      "number": "議案第37号",
+      "title": "生駒市行政組織条例の一部を改正する条例の制定について",
+      "status": "done"
+    },
+    {
+      "id": "r8-5teirei-006",
+      "sessionId": "r8-5teirei",
+      "number": "議案第38号",
+      "title": "生駒市職員等の旅費に関する条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-5teirei-007",
+      "sessionId": "r8-5teirei",
+      "number": "議案第39号",
+      "title": "篤志寄附基金条例の一部を改正する条例の制定について",
+      "status": "done"
+    },
+    {
+      "id": "r8-5teirei-008",
+      "sessionId": "r8-5teirei",
+      "number": "議案第40号",
+      "title": "生駒市税条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-5teirei-009",
+      "sessionId": "r8-5teirei",
+      "number": "議案第41号",
+      "title": "訴訟上の和解について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-5teirei-010",
+      "sessionId": "r8-5teirei",
+      "number": "議案第42号",
+      "title": "市道路線の認定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-5teirei-011",
+      "sessionId": "r8-5teirei",
+      "number": "議案第43号",
+      "title": "生駒市監査委員の選任について",
+      "status": "done"
+    },
+    {
+      "id": "r8-5teirei-012",
+      "sessionId": "r8-5teirei",
+      "number": "議案第44号",
+      "title": "生駒市農業委員会委員の任命について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-5teirei-013",
+      "sessionId": "r8-5teirei",
+      "number": "議案第45号",
+      "title": "固定資産評価員の選任について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-5teirei-014",
+      "sessionId": "r8-5teirei",
+      "number": "議案第46号",
+      "title": "財産の取得について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-5teirei-015",
+      "sessionId": "r8-5teirei",
+      "number": "議案第47号",
+      "title": "令和8年度生駒市一般会計補正予算（第2回）",
+      "status": "pending"
+    },
+    {
+      "id": "r8-5teirei-016",
+      "sessionId": "r8-5teirei",
+      "number": "議案第48号",
+      "title": "生駒市印鑑条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-5teirei-017",
+      "sessionId": "r8-5teirei",
+      "number": "議案第49号",
+      "title": "生駒市消防団員等公務災害補償条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-5teirei-018",
+      "sessionId": "r8-5teirei",
+      "number": "議案第50号",
+      "title": "財産の取得について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-5teirei-019",
+      "sessionId": "r8-5teirei",
+      "number": "議員提出議案第1号",
+      "title": "国連憲章及び国際人道法の遵守と平和的解決を求める意見書について",
+      "status": "done"
+    },
+    {
+      "id": "r8-5teirei-020",
+      "sessionId": "r8-5teirei",
+      "number": "議員提出議案第2号",
+      "title": "女性差別撤廃条約選択議定書の速やかな批准を求める意見書について",
+      "status": "done"
+    },
+    {
+      "id": "r8-5teirei-021",
+      "sessionId": "r8-5teirei",
+      "number": "議員提出議案第3号",
+      "title": "生駒市議会会議規則の一部を改正する規則の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-001",
+      "sessionId": "r8-6teirei",
+      "number": "報告第8号",
+      "title": "令和7年度決算に基づく生駒市健全化判断比率の報告について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-002",
+      "sessionId": "r8-6teirei",
+      "number": "報告第9号",
+      "title": "令和7年度決算に基づく生駒市資金不足比率の報告について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-003",
+      "sessionId": "r8-6teirei",
+      "number": "報告第10号",
+      "title": "市長専決処分の報告について（損害賠償の額の決定について）",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-004",
+      "sessionId": "r8-6teirei",
+      "number": "議案第51号",
+      "title": "専決処分につき承認を求めることについて（令和8年度生駒市一般会計補正予算（第3回））",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-005",
+      "sessionId": "r8-6teirei",
+      "number": "議案第52号",
+      "title": "令和8年度生駒市一般会計補正予算（第4回）",
+      "status": "done"
+    },
+    {
+      "id": "r8-6teirei-006",
+      "sessionId": "r8-6teirei",
+      "number": "議案第53号",
+      "title": "令和8年度生駒市介護保険特別会計補正予算（第1回）",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-007",
+      "sessionId": "r8-6teirei",
+      "number": "議案第54号",
+      "title": "令和8年度生駒市後期高齢者医療特別会計補正予算（第1回）",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-008",
+      "sessionId": "r8-6teirei",
+      "number": "議案第55号",
+      "title": "令和8年度生駒市病院事業会計補正予算（第1回）",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-009",
+      "sessionId": "r8-6teirei",
+      "number": "議案第56号",
+      "title": "生駒市個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-010",
+      "sessionId": "r8-6teirei",
+      "number": "議案第57号",
+      "title": "生駒市認可地縁団体印鑑条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-011",
+      "sessionId": "r8-6teirei",
+      "number": "議案第58号",
+      "title": "生駒市任期付市費負担教員の給与等に関する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-012",
+      "sessionId": "r8-6teirei",
+      "number": "議案第59号",
+      "title": "生駒市都市計画事業基金条例の制定について",
+      "status": "done"
+    },
+    {
+      "id": "r8-6teirei-013",
+      "sessionId": "r8-6teirei",
+      "number": "議案第60号",
+      "title": "生駒市家庭的保育事業等の設備及び運営に関する基準を定める条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-014",
+      "sessionId": "r8-6teirei",
+      "number": "議案第61号",
+      "title": "生駒市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-015",
+      "sessionId": "r8-6teirei",
+      "number": "議案第62号",
+      "title": "生駒市特定教育・保育施設及び特定地域型保育事業の利用者負担に関する条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-016",
+      "sessionId": "r8-6teirei",
+      "number": "議案第63号",
+      "title": "生駒市子ども医療費助成条例等の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-017",
+      "sessionId": "r8-6teirei",
+      "number": "議案第64号",
+      "title": "生駒市廃棄物の処理及び清掃に関する条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-018",
+      "sessionId": "r8-6teirei",
+      "number": "議案第65号",
+      "title": "生駒市景観条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-019",
+      "sessionId": "r8-6teirei",
+      "number": "議案第66号",
+      "title": "財産の取得について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-020",
+      "sessionId": "r8-6teirei",
+      "number": "議案第67号",
+      "title": "財産の取得について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-021",
+      "sessionId": "r8-6teirei",
+      "number": "議案第68号",
+      "title": "住居表示を実施すべき市街地の区域及び当該区域における住居表示の方法について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-022",
+      "sessionId": "r8-6teirei",
+      "number": "議案第69号",
+      "title": "市道路線の認定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-023",
+      "sessionId": "r8-6teirei",
+      "number": "議案第70号",
+      "title": "市道路線の廃止について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-024",
+      "sessionId": "r8-6teirei",
+      "number": "議案第71号",
+      "title": "生駒市公平委員会委員の選任について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-025",
+      "sessionId": "r8-6teirei",
+      "number": "議案第72号",
+      "title": "生駒市教育委員会委員の任命について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-026",
+      "sessionId": "r8-6teirei",
+      "number": "議案第73号",
+      "title": "生駒市政治倫理審査会委員の解嘱について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-027",
+      "sessionId": "r8-6teirei",
+      "number": "議案第74号",
+      "title": "令和7年度生駒市一般会計決算の認定について",
+      "status": "done"
+    },
+    {
+      "id": "r8-6teirei-028",
+      "sessionId": "r8-6teirei",
+      "number": "議案第75号",
+      "title": "令和7年度生駒市公共施設整備基金特別会計決算の認定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-029",
+      "sessionId": "r8-6teirei",
+      "number": "議案第76号",
+      "title": "令和7年度生駒市介護保険特別会計決算の認定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-030",
+      "sessionId": "r8-6teirei",
+      "number": "議案第77号",
+      "title": "令和7年度生駒市国民健康保険特別会計決算の認定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-031",
+      "sessionId": "r8-6teirei",
+      "number": "議案第78号",
+      "title": "令和7年度生駒市後期高齢者医療特別会計決算の認定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-032",
+      "sessionId": "r8-6teirei",
+      "number": "議案第79号",
+      "title": "令和7年度生駒市下水道事業会計剰余金の処分及び決算の認定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-033",
+      "sessionId": "r8-6teirei",
+      "number": "議案第80号",
+      "title": "令和7年度生駒市病院事業会計決算の認定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-034",
+      "sessionId": "r8-6teirei",
+      "number": "議案第81号",
+      "title": "生駒市政治倫理審査会委員の委嘱について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-035",
+      "sessionId": "r8-6teirei",
+      "number": "議案第82号",
+      "title": "上中学校校舎長寿命化改修工事（Ⅰ・Ⅱ期）請負契約の締結について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-036",
+      "sessionId": "r8-6teirei",
+      "number": "議案第83号",
+      "title": "損害賠償の額の決定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-037",
+      "sessionId": "r8-6teirei",
+      "number": "諮問第2号",
+      "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-038",
+      "sessionId": "r8-6teirei",
+      "number": "議員提出議案第4号",
+      "title": "働く者の声を尊重した労働時間法制の実現とILO三者構成原則の堅持を求める意見書について",
+      "status": "done"
+    },
+    {
+      "id": "r8-6teirei-039",
+      "sessionId": "r8-6teirei",
+      "number": "議員提出議案第5号",
+      "title": "生駒市議会基本条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-040",
+      "sessionId": "r8-6teirei",
+      "number": "陳情第2号",
+      "title": "高山第2工区に係る現行まちづくりプランの更新及び里地里山生態系等資源活用・収益事業実施に関する要請書",
+      "status": "pending"
+    },
+    {
+      "id": "r8-6teirei-041",
+      "sessionId": "r8-6teirei",
+      "number": "陳情第3号",
+      "title": "物価高騰に見合う年金額の改定を求める意見書の採択に関する要請書",
+      "status": "pending"
+    },
+    {
+      "id": "r8-7teirei-001",
+      "sessionId": "r8-7teirei",
+      "number": "報告第11号",
+      "title": "市長専決処分の報告について（損害賠償の額の決定及び和解について）",
+      "status": "pending"
+    },
+    {
+      "id": "r8-7teirei-002",
+      "sessionId": "r8-7teirei",
+      "number": "報告第12号",
+      "title": "市長専決処分の報告について（損害賠償の額の決定について）",
+      "status": "pending"
+    },
+    {
+      "id": "r8-7teirei-003",
+      "sessionId": "r8-7teirei",
+      "number": "報告第13号",
+      "title": "市長専決処分の報告について（損害賠償の額の決定について）",
+      "status": "pending"
+    },
+    {
+      "id": "r8-7teirei-004",
+      "sessionId": "r8-7teirei",
+      "number": "報告第14号",
+      "title": "市長専決処分の報告について（損害賠償の額の決定について）",
+      "status": "pending"
+    },
+    {
+      "id": "r8-7teirei-005",
+      "sessionId": "r8-7teirei",
+      "number": "議案第84号",
+      "title": "令和8年度生駒市一般会計補正予算（第5回）",
+      "status": "pending"
+    },
+    {
+      "id": "r8-7teirei-006",
+      "sessionId": "r8-7teirei",
+      "number": "議案第85号",
+      "title": "令和8年度生駒市介護保険特別会計補正予算（第2回）",
+      "status": "pending"
+    },
+    {
+      "id": "r8-7teirei-007",
+      "sessionId": "r8-7teirei",
+      "number": "議案第86号",
+      "title": "令和8年度生駒市国民健康保険特別会計補正予算（第1回）",
+      "status": "pending"
+    },
+    {
+      "id": "r8-7teirei-008",
+      "sessionId": "r8-7teirei",
+      "number": "議案第87号",
+      "title": "生駒市議会の議員の議員報酬、費用弁償及び期末手当に関する条例等の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-7teirei-009",
+      "sessionId": "r8-7teirei",
+      "number": "議案第88号",
+      "title": "生駒市の特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-7teirei-010",
+      "sessionId": "r8-7teirei",
+      "number": "議案第89号",
+      "title": "生駒市の一般職の職員の給与に関する条例等の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-7teirei-011",
+      "sessionId": "r8-7teirei",
+      "number": "議案第90号",
+      "title": "生駒市立学校設置条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-7teirei-012",
+      "sessionId": "r8-7teirei",
+      "number": "議案第91号",
+      "title": "生駒市人権擁護に関する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-7teirei-013",
+      "sessionId": "r8-7teirei",
+      "number": "議案第92号",
+      "title": "生駒市下水道条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-7teirei-014",
+      "sessionId": "r8-7teirei",
+      "number": "議案第93号",
+      "title": "生駒市火災予防条例の一部を改正する条例の制定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-7teirei-015",
+      "sessionId": "r8-7teirei",
+      "number": "議案第94号",
+      "title": "生駒市高山竹林園の指定管理者の指定について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-7teirei-016",
+      "sessionId": "r8-7teirei",
+      "number": "議案第95号",
+      "title": "町の区域及び名称の変更について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-7teirei-017",
+      "sessionId": "r8-7teirei",
+      "number": "議案第96号",
+      "title": "生駒市政治倫理審査会委員の解嘱について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-7teirei-018",
+      "sessionId": "r8-7teirei",
+      "number": "議案第97号",
+      "title": "生駒南中学校校舎等解体工事請負契約の締結について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-7teirei-019",
+      "sessionId": "r8-7teirei",
+      "number": "議案第98号",
+      "title": "生駒市政治倫理審査会委員の委嘱について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-7teirei-020",
+      "sessionId": "r8-7teirei",
+      "number": "議案第99号",
+      "title": "南コミュニティセンターせせらぎ空調設備更新工事請負変更契約の締結について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-7teirei-021",
+      "sessionId": "r8-7teirei",
+      "number": "議案第100号",
+      "title": "財産の取得の変更について",
+      "status": "pending"
+    },
+    {
+      "id": "r8-7teirei-022",
+      "sessionId": "r8-7teirei",
+      "number": "議員提出議案第6号",
+      "title": "生駒市議会の個人情報の保護に関する条例の一部を改正する条例の制定について",
+      "status": "pending"
+    }
+  ]
+}

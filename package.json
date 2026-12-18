@@ -1,0 +1,19 @@
+{
+  "name": "@mirai-gikai/root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter web build",
+    "typecheck": "pnpm --filter web typecheck",
+    "test": "pnpm --filter web test",
+    "lint": "biome format . && biome lint .",
+    "lint:fix": "biome format --write . && biome lint --write .",
+    "seed": "pnpm --filter web seed",
+    "seed:dry-run": "pnpm --filter web seed:dry-run"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.11"
+  },
+  "packageManager": "pnpm@10.34.9+sha512.f49b5a8ea0fdedb44bb3c0c1d6575092a53c2950d95b7ad15df11f17974877a2de3a01c07e934e9b28ce716e51c09a94962c7306d09be2e1e4b18a8c8762fd32"
+}

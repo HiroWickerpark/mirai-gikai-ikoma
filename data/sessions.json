@@ -1,0 +1,93 @@
+[
+  {
+    "id": "r8-1rinji",
+    "slug": "r8-1rinji",
+    "name": "令和8年第1回（1月）臨時会",
+    "kind": "臨時会",
+    "fiscalYear": 2026,
+    "startDate": "2026-01-19",
+    "endDate": "2026-01-23",
+    "status": "終了",
+    "summary": "1月19日開会、23日閉会。物価高騰対応の令和7年度一般会計補正予算（第7回、議案第2号）が提出後に撤回され、内容を見直した議案第3号として再提出・原案可決された。専決処分の承認1件と合わせて全3件。",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000039907.html",
+    "sortOrder": 1
+  },
+  {
+    "id": "r8-2rinji",
+    "slug": "r8-2rinji",
+    "name": "令和8年第2回（2月）臨時会",
+    "kind": "臨時会",
+    "fiscalYear": 2026,
+    "startDate": "2026-02-17",
+    "endDate": "2026-02-24",
+    "status": "終了",
+    "summary": "2月17日開会、24日閉会。令和7年度一般会計補正予算（第8回）が可決され、専決処分の報告1件と合わせて全2件。1月に撤回された物価高騰対応交付金の活用の考え方も質疑で改めて問われた。",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000040192.html",
+    "sortOrder": 2
+  },
+  {
+    "id": "r8-3teirei",
+    "slug": "r8-3teirei",
+    "name": "令和8年第3回（3月）定例会",
+    "kind": "定例会",
+    "fiscalYear": 2026,
+    "startDate": "2026-03-04",
+    "endDate": "2026-03-24",
+    "status": "終了",
+    "summary": "3月4日開会、24日閉会。令和8年度一般会計予算をはじめ当初予算・条例などが原案可決された。一般質問は14人。陳情6件が陳情書等一覧表に掲載された。議案等は全36件で、答弁要旨と議員別賛否は議会報『いこま市議会のうごき』No.166に公表されている。",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000040461.html",
+    "sortOrder": 3
+  },
+  {
+    "id": "r8-4rinji",
+    "slug": "r8-4rinji",
+    "name": "令和8年第4回（4月）臨時会",
+    "kind": "臨時会",
+    "fiscalYear": 2026,
+    "startDate": "2026-04-28",
+    "endDate": "2026-04-30",
+    "status": "終了",
+    "summary": "4月28日に議決が行われた臨時会。市税・都市計画税・国民健康保険税条例の専決処分承認3件と監査委員の選任同意など全5件。議長・副議長の選挙を含む役員改選も行われた。",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000041170.html",
+    "sortOrder": 4
+  },
+  {
+    "id": "r8-5teirei",
+    "slug": "r8-5teirei",
+    "name": "令和8年第5回（6月）定例会",
+    "kind": "定例会",
+    "fiscalYear": 2026,
+    "startDate": "2026-06-02",
+    "endDate": "2026-06-22",
+    "status": "終了",
+    "summary": "6月2日開会、22日閉会。一般質問は14人。スマートシティ推進部の新設を含む行政組織条例の改正（議案第37号）が賛成10・反対11で否決された。意見書2件を含む議員提出議案3件も可決され、議案等は全21件。答弁要旨と議員別賛否は議会報No.167に公表されている。",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000041397.html",
+    "sortOrder": 5
+  },
+  {
+    "id": "r8-6teirei",
+    "slug": "r8-6teirei",
+    "name": "令和8年第6回（9月）定例会",
+    "kind": "定例会",
+    "fiscalYear": 2026,
+    "startDate": "2026-09-01",
+    "endDate": "2026-09-30",
+    "status": "終了",
+    "summary": "9月1日開会、30日閉会。決算審査の定例会で、令和7年度一般会計決算（議案第74号）が不認定となり、他の会計の決算は認定された。都市計画税の余剰金を積み立てる都市計画事業基金条例は可決。一般質問は15人、議案等は全41件。答弁要旨と議員別賛否は議会報No.168に公表されている。",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000042376.html",
+    "sortOrder": 6
+  },
+  {
+    "id": "r8-7teirei",
+    "slug": "r8-7teirei",
+    "name": "令和8年第7回（12月）定例会",
+    "kind": "定例会",
+    "fiscalYear": 2026,
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-21",
+    "status": "会期中",
+    "summary": "12月2日開会、21日閉会予定で、2026年12月18日時点では会期中。議案等22件のうち6件は議決済みで公表されているが、残り12件の採決結果は未公表。一般質問は15人の通告が公表されており、答弁要旨と議会報への掲載はまだ公表されていない。未公表の内容は推測で書いていない。",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
+    "sortOrder": 7
+  }
+]

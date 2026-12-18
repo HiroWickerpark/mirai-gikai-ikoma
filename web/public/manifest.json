@@ -1,0 +1,17 @@
+{
+  "name": "みらい議会＠生駒市",
+  "short_name": "みらい議会＠生駒市",
+  "description": "生駒市議会の議案・審議結果・一般質問・議員名簿を閲覧できる個人運営の非公式サイト",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1d4d33",
+  "icons": [
+    {
+      "src": "/img/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

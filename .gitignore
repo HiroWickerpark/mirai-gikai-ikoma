@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+coverage
+
+# misc
+.DS_Store
+.vscode
+.claude/worktrees
+*.local.json
+
+# env files（接続文字列等はコミットしない）
+.env
+.env.*
+!.env.example
