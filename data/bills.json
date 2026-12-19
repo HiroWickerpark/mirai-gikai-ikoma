@@ -47,7 +47,7 @@
     "result": "原案可決",
     "resultDetail": "公式議決結果一覧で「原案可決」と公表。全会一致（いこま市議会のうごき No.166（令和8年6月号） 議決結果）",
     "summary": "令和8年第1回（1月）臨時会に提出され、公式議決結果一覧で「原案可決」と公表されています。",
-    "detail": "何が問われたか：撤回された補正予算（第7回）を見直して再提出した令和7年度一般会計補正予算（第7回）で、市民1人あたり5,000円の商品券配布、バス運賃無料DAY（計6回）、中小企業などへの賃上げ促進給付金、住民税非課税世帯への3万円給付などが内容として示された（いこま市議会のうごきNo.166）。市側の説明・議論：同号では、支援を受ける市民へ最も迅速に届ける形であることや公平性などが討論で述べられた。結果：全会一致で原案可決した（同号議決結果）。なお2月臨時会の議案第4号（補正予算第8回）も全会一致で可決し、プレミアム付商品券事業などが内容に含まれた（同号）。",
+    "detail": "何が問われたか：撤回された補正予算（第7回）を見直して再提出した令和7年度一般会計補正予算（第7回）で、見直し後の総事業費は8億3,752万円と示された（いこま市議会のうごきNo.166）。当初案に含まれていたプレミアム付デジタル商品券事業は見直しの対象となった。市側の説明・議論：同号では、支援を受ける市民へ最も迅速に届ける形であることや公平性などが討論で述べられた。結果：全会一致で原案可決した（同号議決結果）。なお2月臨時会の議案第4号（補正予算第8回）も全会一致で可決し、市民1人あたり5,000円の商品券配布などが内容に含まれた（同号）。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_01_001.pdf",
@@ -73,7 +73,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080224_honkaigi_shiryou1.pdf",
-    "sourceLabel": "議決結果一覧（令和8年第2回（2月）臨時会）",
+    "sourceLabel": "本会議資料（令和8年第2回（2月）臨時会）",
     "sourceUrls": [],
     "sortOrder": 4
   },
@@ -107,7 +107,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080324_honkaigi_shiryou1.pdf",
-    "sourceLabel": "議決結果一覧（令和8年第3回（3月）定例会）",
+    "sourceLabel": "本会議資料（令和8年第3回（3月）定例会）",
     "sourceUrls": [],
     "sortOrder": 6
   },
@@ -124,7 +124,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080324_honkaigi_shiryou1.pdf",
-    "sourceLabel": "議決結果一覧（令和8年第3回（3月）定例会）",
+    "sourceLabel": "本会議資料（令和8年第3回（3月）定例会）",
     "sourceUrls": [],
     "sortOrder": 7
   },
@@ -729,7 +729,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080428_honkaigi_shiryou1.pdf",
-    "sourceLabel": "議決結果一覧（令和8年第4回（4月）臨時会）",
+    "sourceLabel": "本会議資料（令和8年第4回（4月）臨時会）",
     "sourceUrls": [],
     "sortOrder": 42
   },
@@ -814,7 +814,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080622_honkaigi_shiryou1.pdf",
-    "sourceLabel": "議決結果一覧（令和8年第5回（6月）定例会）",
+    "sourceLabel": "本会議資料（令和8年第5回（6月）定例会）",
     "sourceUrls": [],
     "sortOrder": 47
   },
@@ -831,7 +831,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080622_honkaigi_shiryou1.pdf",
-    "sourceLabel": "議決結果一覧（令和8年第5回（6月）定例会）",
+    "sourceLabel": "本会議資料（令和8年第5回（6月）定例会）",
     "sourceUrls": [],
     "sortOrder": 48
   },
@@ -848,7 +848,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080622_honkaigi_shiryou1.pdf",
-    "sourceLabel": "議決結果一覧（令和8年第5回（6月）定例会）",
+    "sourceLabel": "本会議資料（令和8年第5回（6月）定例会）",
     "sourceUrls": [],
     "sortOrder": 49
   },
@@ -1032,7 +1032,7 @@
     "result": "原案可決",
     "resultDetail": "公式議決結果一覧で「原案可決」と公表。全会一致（いこま市議会のうごき No.167（令和8年8月号） 議決結果）",
     "summary": "令和8年第5回（6月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。",
-    "detail": "何が問われたか：市民のいのちを守る医療基盤「市民のいのちを守る医療基金」の廃止にともなう篤志寄附基金条例の改正が審議された（いこま市議会のうごきNo.167）。同号によれば、同基金は市立病院の開院から現在まで、頂いた寄付をもとに病院入口のハナミズキ、患者用車いす、プレイ ルーム内パーティション、こども用遊具などの設備や地域福祉委員会の活動などに活用されてきたが、基金残高がなくなったため廃止するものである。結果：全会一致で可決した（同号）。",
+    "detail": "何が問われたか：「市民のいのちを守る医療基金」の廃止にともなう篤志寄附基金条例の改正が審議された（いこま市議会のうごきNo.167）。同号によれば、同基金は市立病院の開院から現在まで、頂いた寄付をもとに病院入口のハナミズキ、患者用車いす、プレイルーム内パーティション、こども用遊具などの設備に活用されてきたが、基金残高がなくなったため廃止するものである。結果：全会一致で可決した（同号）。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_05_002.pdf",
@@ -1105,7 +1105,7 @@
     "result": "同意",
     "resultDetail": "公式議決結果一覧で「同意」と公表。全会一致（いこま市議会のうごき No.167（令和8年8月号） 議決結果）",
     "summary": "令和8年第5回（6月）定例会に提出され、公式議決結果一覧で「同意」と公表されています。",
-    "detail": "何が問われたか：監査委員の選任について、政治倫理審査会委員との兼任の適否が質疑・討論で取り上げられた（いこま市議会のうごきNo.167）。反対・慎重側の主張：同号の討論要旨では、利益相反や外観的独立性への懸念、脅威回避措置の検討と適切な制度運用を強く要望することなどが述べられた。市側・賛成側の説明：同号では、政治倫理審査会と監査委員は互いに市政の監視機関としての役割を持つこと、任期は令和8年4月から令和9年7月までであることなどが示された。結果：異議なく同意した（同号議決結果では全会一致として別掲）。",
+    "detail": "何が問われたか：監査委員（里見優氏）の選任について、政治倫理審査会委員との兼任の適否が質疑・討論で取り上げられた（いこま市議会のうごきNo.167）。賛成討論の要旨では、利益相反や外観的独立性への懸念を踏まえ、脅威回避措置の検討と適切な制度運用を強く要望することなどが述べられた。市側・賛成側の説明：同号では、政治倫理審査会と監査委員は互いに市政の監視機関としての役割を持つこと、任期は令和8年7月から4年間であることなどが示された。結果：異議なく同意した（同号議決結果では全会一致として別掲）。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_05_002.pdf",
@@ -1311,7 +1311,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080930_honkaigi_shiryou1.pdf",
-    "sourceLabel": "議決結果一覧（令和8年第6回（9月）定例会）",
+    "sourceLabel": "本会議資料（令和8年第6回（9月）定例会）",
     "sourceUrls": [],
     "sortOrder": 68
   },
@@ -1328,7 +1328,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080930_honkaigi_shiryou1.pdf",
-    "sourceLabel": "議決結果一覧（令和8年第6回（9月）定例会）",
+    "sourceLabel": "本会議資料（令和8年第6回（9月）定例会）",
     "sourceUrls": [],
     "sortOrder": 69
   },
@@ -1345,7 +1345,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000041/41710/260604.pdf",
-    "sourceLabel": "議決結果一覧（令和8年第6回（9月）定例会）",
+    "sourceLabel": "追加提案分議案書（令和8年第6回（9月）定例会）",
     "sourceUrls": [],
     "sortOrder": 70
   },
@@ -1375,7 +1375,7 @@
     "result": "原案可決",
     "resultDetail": "公式議決結果一覧で「原案可決」と公表",
     "summary": "令和8年第6回（9月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。議員別の賛否は議会報『いこま市議会のうごき』の「議決結果」に公表されています（下の公式資料リンク参照）。",
-    "detail": "何が問われたか：令和8年度一般会計補正予算（第4回）（歳入歳出に22億7,605万4,000円を追加）について、都市計画事業基金への積立金（1億9,378万4,000円）や道の駅導入可能性調査業務の債務負担行為などを削除する修正案が予算委員会に提出された（いこま市議会のうごきNo.168）。補正の主な内容として、豪雨災害にともなう道路・河川・農地災害復旧事業費、水道基本料金を1カ月分減免するための県広域水道企業団への補助金、生駒南中学校校舎解体工事に係る経費などが同号に示された。反対・慎重側の主張：同号の反対討論要旨では、都市計画税の余剰金を基金に積み立てることの必要性・合理性が十分確認できないこと、債務負担行為は単年度で完結するのが原則であること、水道基本料金減免の費用対効果や水道広域化による効率化の考え方との整合などが指摘された。結果：予算委員会・本会議とも修正案は否決され、原案が賛成多数で可決した（同号）。",
+    "detail": "何が問われたか：令和8年度一般会計補正予算（第4回）（歳入歳出に22億7,605万4,000円を追加）について、都市計画事業基金への積立金（1億9,378万4,000円）を削除する修正案が予算委員会に提出された（いこま市議会のうごきNo.168）。補正の主な内容として、豪雨災害にともなう道路・河川・農地災害復旧事業費、水道基本料金を1カ月分減免するための県広域水道企業団への補助金、生駒南中学校校舎解体工事に係る経費などが同号に示された。反対・慎重側の主張：同号の反対討論要旨では、都市計画税の余剰金を基金に積み立てることの必要性・合理性が十分確認できないこと、債務負担行為は単年度で完結するのが原則であること、水道基本料金減免の費用対効果や水道広域化による効率化の考え方との整合などが指摘された。結果：予算委員会・本会議とも修正案は否決され、原案が賛成多数で可決した（同号）。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_06_002.pdf",
@@ -2028,7 +2028,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
+    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 109
   },
@@ -2045,7 +2045,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
+    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 110
   },
@@ -2062,7 +2062,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
+    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 111
   },
@@ -2079,7 +2079,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
+    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 112
   },
@@ -2096,7 +2096,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
+    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 113
   },
@@ -2113,7 +2113,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
+    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 114
   },
@@ -2147,7 +2147,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
+    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 116
   },
@@ -2164,7 +2164,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
+    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 117
   },
@@ -2181,7 +2181,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
+    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 118
   },
@@ -2198,7 +2198,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
+    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 119
   },
@@ -2215,7 +2215,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
+    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 120
   },
@@ -2266,7 +2266,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
+    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 123
   },
@@ -2283,7 +2283,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
+    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 124
   },
@@ -2317,7 +2317,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
+    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 126
   },
@@ -2351,7 +2351,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
+    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 128
   },
@@ -2368,7 +2368,7 @@
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
+    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 129
   },

@@ -104,7 +104,7 @@ export default async function BillDetailPage({
         <>
           <h2>議員別の賛否</h2>
           <p className="note">
-            議会報『いこま市議会のうごき』の「議決結果」で公表されている議員別賛否です。会派名は公表時点の表記です。
+            市公式資料で公表されている議員別賛否です（氏名の裏付けは市公式ページ、会派名は議会報『いこま市議会のうごき』議決結果の公表時点の表記）。
           </p>
           <div className="table-wrap">
             <table>
