@@ -8,12 +8,21 @@
     "result": "承認",
     "resultDetail": "公式議決結果一覧で「承認」と公表。全会一致（いこま市議会のうごき No.166（令和8年6月号） 議決結果）",
     "summary": "令和8年第1回（1月）臨時会に提出され、公式議決結果一覧で「承認」と公表されています。",
-    "detail": "",
+    "detail": "何が問われたか：令和7年度一般会計補正予算（第6回）を、市議会を招集する時間的余裕がなかったとして地方自治法第179条第1項により令和8年1月7日に専決処分したことへの承認が求められた（1月臨時会議案書）。市側の説明：議案書では歳入歳出それぞれ4億1,094万円を追加し、総額を498億5,312万円とすること、繰越明許費の補正を行うことが示された。質疑の要旨は議会報No.166に掲載されていない。結果：全会一致で承認された（同号議決結果）。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_01_001.pdf",
     "sourceLabel": "議決結果一覧（令和8年第1回（1月）臨時会）",
-    "sourceUrls": [],
+    "sourceUrls": [
+      {
+        "label": "令和8年第1回（1月）臨時会議案書（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000040/40029/260101.pdf"
+      },
+      {
+        "label": "いこま市議会のうごき No.166（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000039/39888/r08_06.pdf"
+      }
+    ],
     "sortOrder": 1
   },
   {
@@ -69,12 +78,17 @@
     "result": "議決なし",
     "resultDetail": "報告案件のため議決結果一覧に結果の掲載なし",
     "summary": "令和8年第2回（2月）臨時会に報告された案件です。議決を要する案件ではないため、公式議決結果一覧に結果の掲載はありません。",
-    "detail": "",
+    "detail": "何が報告されたか：損害賠償の額の決定及び和解について、市長が専決処分したことが2月臨時会（令和8年2月17日開会）の日程第3として報告された（2月臨時会本会議資料）。質疑の要旨は議会報No.166に掲載されていない。結果：議決を要しない報告案件であり、議会報No.166議決結果では全会一致で了承等とした議案として別掲されている。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080224_honkaigi_shiryou1.pdf",
     "sourceLabel": "本会議資料（令和8年第2回（2月）臨時会）",
-    "sourceUrls": [],
+    "sourceUrls": [
+      {
+        "label": "いこま市議会のうごき No.166（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000039/39888/r08_06.pdf"
+      }
+    ],
     "sortOrder": 4
   },
   {
@@ -86,12 +100,21 @@
     "result": "可決",
     "resultDetail": "公式議決結果一覧で「可決」と公表。全会一致（いこま市議会のうごき No.166（令和8年6月号） 議決結果）",
     "summary": "令和8年第2回（2月）臨時会に提出され、公式議決結果一覧で「可決」と公表されています。",
-    "detail": "",
+    "detail": "何が問われたか：令和7年度一般会計補正予算（第8回）で、議会報No.166にはプレミアム付商品券事業、中小企業などへの賃上げ促進給付金、事業所開設支援補助金、観光事業者受入環境向上支援補助金、障がい福祉サービス事業者・介護事業所・市立病院などへの補助金が物価高騰対応事業の内容として示された。質疑では、国の物価高騰対応重点支援地方創生臨時交付金を活用した補正予算のメニューをどのような考えで提案したかが通告された（2月臨時会本会議資料・質疑通告一覧表）。市側の答弁要旨は議会報に掲載されていない。結果：予算委員会で原案可決と審査され、本会議でも全会一致で可決した（同資料・同号議決結果）。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_02.pdf",
     "sourceLabel": "議決結果一覧（令和8年第2回（2月）臨時会）",
-    "sourceUrls": [],
+    "sourceUrls": [
+      {
+        "label": "令和8年第2回（2月）臨時会本会議資料（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080224_honkaigi_shiryou1.pdf"
+      },
+      {
+        "label": "いこま市議会のうごき No.166（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000039/39888/r08_06.pdf"
+      }
+    ],
     "sortOrder": 5
   },
   {
@@ -103,12 +126,17 @@
     "result": "議決なし",
     "resultDetail": "報告案件のため議決結果一覧に結果の掲載なし",
     "summary": "令和8年第3回（3月）定例会に報告された案件です。議決を要する案件ではないため、公式議決結果一覧に結果の掲載はありません。",
-    "detail": "",
+    "detail": "何が報告されたか：変更契約の締結について、市長が専決処分したことが3月定例会最終日（令和8年3月24日）の日程第4として報告された（3月定例会本会議資料）。質疑の要旨は議会報No.166に掲載されていない。結果：議決を要しない報告案件であり、同号議決結果では全会一致で了承等とした議案として別掲されている。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080324_honkaigi_shiryou1.pdf",
     "sourceLabel": "本会議資料（令和8年第3回（3月）定例会）",
-    "sourceUrls": [],
+    "sourceUrls": [
+      {
+        "label": "いこま市議会のうごき No.166（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000039/39888/r08_06.pdf"
+      }
+    ],
     "sortOrder": 6
   },
   {
@@ -120,12 +148,17 @@
     "result": "議決なし",
     "resultDetail": "報告案件のため議決結果一覧に結果の掲載なし",
     "summary": "令和8年第3回（3月）定例会に報告された案件です。議決を要する案件ではないため、公式議決結果一覧に結果の掲載はありません。",
-    "detail": "",
+    "detail": "何が報告されたか：変更契約の締結について、市長が専決処分したことが3月定例会最終日（令和8年3月24日）の日程第5として報告された（3月定例会本会議資料）。質疑の要旨は議会報No.166に掲載されていない。結果：議決を要しない報告案件であり、同号議決結果では全会一致で了承等とした議案として別掲されている。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080324_honkaigi_shiryou1.pdf",
     "sourceLabel": "本会議資料（令和8年第3回（3月）定例会）",
-    "sourceUrls": [],
+    "sourceUrls": [
+      {
+        "label": "いこま市議会のうごき No.166（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000039/39888/r08_06.pdf"
+      }
+    ],
     "sortOrder": 7
   },
   {
@@ -135,16 +168,127 @@
     "category": "議案",
     "title": "令和8年度生駒市一般会計予算",
     "result": "原案可決",
-    "resultDetail": "公式議決結果一覧で「原案可決」と公表",
-    "summary": "令和8年第3回（3月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。議員別の賛否は議会報『いこま市議会のうごき』の「議決結果」に公表されています（下の公式資料リンク参照）。",
+    "resultDetail": "公式議決結果一覧で「原案可決」と公表。賛成19・反対2（いこま市議会のうごき No.166（令和8年6月号）議決結果、議長を除く）",
+    "summary": "令和8年第3回（3月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。",
     "detail": "何が問われたか：令和8年度一般会計予算（歳入歳出総額489億300万円、前年度から2.7％増と同号に記載）を含む当初予算案の妥当性が、予算委員会で4日間にわたり審査された（いこま市議会のうごきNo.166）。市側の説明：こども誰でも通園制度、学びの多様化学校整備、学校給食材料経費高騰への措置、がん検診WEB予約システム導入などが予算内容の抜粋として示された（同号）。反対・慎重側の主張：同号の討論要旨では、物価や人件費が高騰するなか事業の精査や戦略的視点が弱いこと、補助金獲得が目的化する懸念、中長期の財政見通しへの疑問などが指摘され、本予算案に反対する旨が述べられた。一方、賛成側は市民生活を支え将来への展望を示すものとして賛成した（同号）。結果：賛成多数で可決した（同号議決結果では賛否が分かれた議案として掲載）。",
     "factionVotes": null,
-    "memberVotes": null,
+    "memberVotes": [
+      {
+        "member": "浜田 佳資",
+        "faction": "日本共産党",
+        "vote": "反対"
+      },
+      {
+        "member": "竹内 ひろみ",
+        "faction": "日本共産党",
+        "vote": "反対"
+      },
+      {
+        "member": "惠比須 幹夫",
+        "faction": "生駒市議会公明党",
+        "vote": "賛成"
+      },
+      {
+        "member": "成田 智樹",
+        "faction": "生駒市議会公明党",
+        "vote": "賛成"
+      },
+      {
+        "member": "山下 一哉",
+        "faction": "生駒市議会公明党",
+        "vote": "賛成"
+      },
+      {
+        "member": "芦谷 真治",
+        "faction": "日本維新の会",
+        "vote": "賛成"
+      },
+      {
+        "member": "辰巳 綾子",
+        "faction": "日本維新の会",
+        "vote": "賛成"
+      },
+      {
+        "member": "白本 和久",
+        "faction": "絆",
+        "vote": "賛成"
+      },
+      {
+        "member": "吉村 善明",
+        "faction": "絆",
+        "vote": "賛成"
+      },
+      {
+        "member": "片山 誠也",
+        "faction": "絆",
+        "vote": "議長のため採決に加わらず"
+      },
+      {
+        "member": "改正 大祐",
+        "faction": "絆",
+        "vote": "賛成"
+      },
+      {
+        "member": "森 雄亮",
+        "faction": "絆",
+        "vote": "賛成"
+      },
+      {
+        "member": "橋本 宏淳",
+        "faction": "絆",
+        "vote": "賛成"
+      },
+      {
+        "member": "福中 眞美",
+        "faction": "",
+        "vote": "賛成"
+      },
+      {
+        "member": "伊木 まり子",
+        "faction": "",
+        "vote": "賛成"
+      },
+      {
+        "member": "塩見 牧子",
+        "faction": "無会派",
+        "vote": "賛成"
+      },
+      {
+        "member": "神山 さとし",
+        "faction": "無会派",
+        "vote": "賛成"
+      },
+      {
+        "member": "加藤 裕美",
+        "faction": "無会派",
+        "vote": "賛成"
+      },
+      {
+        "member": "中嶋 宏明",
+        "faction": "無会派",
+        "vote": "賛成"
+      },
+      {
+        "member": "中尾 節子",
+        "faction": "無会派",
+        "vote": "賛成"
+      },
+      {
+        "member": "梶井 憲子",
+        "faction": "無会派",
+        "vote": "賛成"
+      },
+      {
+        "member": "髙杉 千代子",
+        "faction": "無会派",
+        "vote": "賛成"
+      }
+    ],
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_03_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第3回（3月）定例会）",
     "sourceUrls": [
       {
-        "label": "いこま市議会のうごき No.166",
+        "label": "いこま市議会のうごき No.166（令和8年6月号）議決結果（議員別賛否）",
         "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000039/39888/r08_06.pdf"
       }
     ],
@@ -159,12 +303,25 @@
     "result": "原案可決",
     "resultDetail": "公式議決結果一覧で「原案可決」と公表。全会一致（いこま市議会のうごき No.166（令和8年6月号） 議決結果）",
     "summary": "令和8年第3回（3月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。",
-    "detail": "",
+    "detail": "何が問われたか：令和8年度介護保険特別会計予算が、一般会計予算等とともに予算委員会（厚生文教分科会）で審査された（3月定例会議案書・本会議資料）。議会報No.166では当初予算全体の審査・討論要旨が掲載されているが、本会計個別の質疑要旨は掲載されていない。結果：予算委員会で原案可決と審査され、本会議でも全会一致で原案可決した（本会議資料・同号議決結果）。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_03_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第3回（3月）定例会）",
-    "sourceUrls": [],
+    "sourceUrls": [
+      {
+        "label": "令和8年第3回（3月）定例会議案書（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000040/40499/260301.pdf"
+      },
+      {
+        "label": "令和8年第3回（3月）定例会本会議資料（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080324_honkaigi_shiryou1.pdf"
+      },
+      {
+        "label": "いこま市議会のうごき No.166（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000039/39888/r08_06.pdf"
+      }
+    ],
     "sortOrder": 9
   },
   {
@@ -176,12 +333,25 @@
     "result": "原案可決",
     "resultDetail": "公式議決結果一覧で「原案可決」と公表。全会一致（いこま市議会のうごき No.166（令和8年6月号） 議決結果）",
     "summary": "令和8年第3回（3月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。",
-    "detail": "",
+    "detail": "何が問われたか：令和8年度国民健康保険特別会計予算が、予算委員会（厚生文教分科会）で審査された（3月定例会議案書・本会議資料）。議会報No.166では当初予算全体の審査・討論要旨が掲載されているが、本会計個別の質疑要旨は掲載されていない。結果：予算委員会で原案可決と審査され、本会議でも全会一致で原案可決した（本会議資料・同号議決結果）。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_03_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第3回（3月）定例会）",
-    "sourceUrls": [],
+    "sourceUrls": [
+      {
+        "label": "令和8年第3回（3月）定例会議案書（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000040/40499/260301.pdf"
+      },
+      {
+        "label": "令和8年第3回（3月）定例会本会議資料（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080324_honkaigi_shiryou1.pdf"
+      },
+      {
+        "label": "いこま市議会のうごき No.166（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000039/39888/r08_06.pdf"
+      }
+    ],
     "sortOrder": 10
   },
   {
@@ -193,12 +363,25 @@
     "result": "原案可決",
     "resultDetail": "公式議決結果一覧で「原案可決」と公表。全会一致（いこま市議会のうごき No.166（令和8年6月号） 議決結果）",
     "summary": "令和8年第3回（3月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。",
-    "detail": "",
+    "detail": "何が問われたか：令和8年度後期高齢者医療特別会計予算が、予算委員会（厚生文教分科会）で審査された（3月定例会議案書・本会議資料）。議会報No.166では当初予算全体の審査・討論要旨が掲載されているが、本会計個別の質疑要旨は掲載されていない。結果：予算委員会で原案可決と審査され、本会議でも全会一致で原案可決した（本会議資料・同号議決結果）。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_03_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第3回（3月）定例会）",
-    "sourceUrls": [],
+    "sourceUrls": [
+      {
+        "label": "令和8年第3回（3月）定例会議案書（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000040/40499/260301.pdf"
+      },
+      {
+        "label": "令和8年第3回（3月）定例会本会議資料（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080324_honkaigi_shiryou1.pdf"
+      },
+      {
+        "label": "いこま市議会のうごき No.166（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000039/39888/r08_06.pdf"
+      }
+    ],
     "sortOrder": 11
   },
   {
@@ -210,12 +393,25 @@
     "result": "原案可決",
     "resultDetail": "公式議決結果一覧で「原案可決」と公表。全会一致（いこま市議会のうごき No.166（令和8年6月号） 議決結果）",
     "summary": "令和8年第3回（3月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。",
-    "detail": "",
+    "detail": "何が問われたか：令和8年度下水道事業会計予算が、予算委員会（経済建設分科会）で審査された（3月定例会議案書・本会議資料）。議会報No.166では当初予算全体の審査・討論要旨が掲載されているが、本会計個別の質疑要旨は掲載されていない。結果：予算委員会で原案可決と審査され、本会議でも全会一致で原案可決した（本会議資料・同号議決結果）。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_03_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第3回（3月）定例会）",
-    "sourceUrls": [],
+    "sourceUrls": [
+      {
+        "label": "令和8年第3回（3月）定例会議案書（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000040/40499/260301.pdf"
+      },
+      {
+        "label": "令和8年第3回（3月）定例会本会議資料（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080324_honkaigi_shiryou1.pdf"
+      },
+      {
+        "label": "いこま市議会のうごき No.166（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000039/39888/r08_06.pdf"
+      }
+    ],
     "sortOrder": 12
   },
   {
@@ -227,12 +423,25 @@
     "result": "原案可決",
     "resultDetail": "公式議決結果一覧で「原案可決」と公表。全会一致（いこま市議会のうごき No.166（令和8年6月号） 議決結果）",
     "summary": "令和8年第3回（3月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。",
-    "detail": "",
+    "detail": "何が問われたか：令和8年度病院事業会計予算が、予算委員会（厚生文教分科会）で審査された（3月定例会議案書・本会議資料）。同会期の厚生文教委員会では令和8年度生駒市立病院事業計画書について医療提供計画・施設管理計画・組織図・収支計画の報告を受け質疑したことが本会議資料に示されている。議会報No.166に本会計個別の質疑要旨は掲載されていない。結果：予算委員会で原案可決と審査され、本会議でも全会一致で原案可決した（本会議資料・同号議決結果）。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_03_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第3回（3月）定例会）",
-    "sourceUrls": [],
+    "sourceUrls": [
+      {
+        "label": "令和8年第3回（3月）定例会議案書（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000040/40499/260301.pdf"
+      },
+      {
+        "label": "令和8年第3回（3月）定例会本会議資料（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080324_honkaigi_shiryou1.pdf"
+      },
+      {
+        "label": "いこま市議会のうごき No.166（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000039/39888/r08_06.pdf"
+      }
+    ],
     "sortOrder": 13
   },
   {
@@ -242,16 +451,127 @@
     "category": "議案",
     "title": "令和7年度生駒市一般会計補正予算（第9回）",
     "result": "原案可決",
-    "resultDetail": "公式議決結果一覧で「原案可決」と公表",
-    "summary": "令和8年第3回（3月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。議員別の賛否は議会報『いこま市議会のうごき』の「議決結果」に公表されています（下の公式資料リンク参照）。",
+    "resultDetail": "公式議決結果一覧で「原案可決」と公表。賛成12・反対9（いこま市議会のうごき No.166（令和8年6月号）議決結果、議長を除く）",
+    "summary": "令和8年第3回（3月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。",
     "detail": "何が問われたか：令和7年度一般会計補正予算（第9回）（歳入歳出に9億8,763万7,000円を追加）について、新しい地域コミュニティ構築推進事業に係る経費を削除する修正案が提出された（いこま市議会のうごきNo.166）。対象議案は同号の議案審議記事により議案第11号（補正予算第9回）と確認できる。反対・慎重側の主張：同号の討論要旨では、同事業について費用対効果や実効性、成果指標の妥当性、自治会の弱体化や地域のつながりの希薄化を招く懸念、限られた財源のなかで多額の税金を投入することへの問題などが指摘された。賛成側は、地域のつながりをつくるきっかけとなり、行政が黒子に徹して支える事業であるとして賛成した（同号）。結果：予算委員会・本会議とも修正案は否決され、原案が賛成多数で可決した（同号）。",
     "factionVotes": null,
-    "memberVotes": null,
+    "memberVotes": [
+      {
+        "member": "浜田 佳資",
+        "faction": "日本共産党",
+        "vote": "反対"
+      },
+      {
+        "member": "竹内 ひろみ",
+        "faction": "日本共産党",
+        "vote": "反対"
+      },
+      {
+        "member": "惠比須 幹夫",
+        "faction": "生駒市議会公明党",
+        "vote": "賛成"
+      },
+      {
+        "member": "成田 智樹",
+        "faction": "生駒市議会公明党",
+        "vote": "賛成"
+      },
+      {
+        "member": "山下 一哉",
+        "faction": "生駒市議会公明党",
+        "vote": "賛成"
+      },
+      {
+        "member": "芦谷 真治",
+        "faction": "日本維新の会",
+        "vote": "反対"
+      },
+      {
+        "member": "辰巳 綾子",
+        "faction": "日本維新の会",
+        "vote": "反対"
+      },
+      {
+        "member": "白本 和久",
+        "faction": "絆",
+        "vote": "賛成"
+      },
+      {
+        "member": "吉村 善明",
+        "faction": "絆",
+        "vote": "賛成"
+      },
+      {
+        "member": "片山 誠也",
+        "faction": "絆",
+        "vote": "議長のため採決に加わらず"
+      },
+      {
+        "member": "改正 大祐",
+        "faction": "絆",
+        "vote": "賛成"
+      },
+      {
+        "member": "森 雄亮",
+        "faction": "絆",
+        "vote": "賛成"
+      },
+      {
+        "member": "橋本 宏淳",
+        "faction": "絆",
+        "vote": "賛成"
+      },
+      {
+        "member": "福中 眞美",
+        "faction": "",
+        "vote": "反対"
+      },
+      {
+        "member": "伊木 まり子",
+        "faction": "",
+        "vote": "賛成"
+      },
+      {
+        "member": "塩見 牧子",
+        "faction": "無会派",
+        "vote": "反対"
+      },
+      {
+        "member": "神山 さとし",
+        "faction": "無会派",
+        "vote": "反対"
+      },
+      {
+        "member": "加藤 裕美",
+        "faction": "無会派",
+        "vote": "反対"
+      },
+      {
+        "member": "中嶋 宏明",
+        "faction": "無会派",
+        "vote": "賛成"
+      },
+      {
+        "member": "中尾 節子",
+        "faction": "無会派",
+        "vote": "賛成"
+      },
+      {
+        "member": "梶井 憲子",
+        "faction": "無会派",
+        "vote": "賛成"
+      },
+      {
+        "member": "髙杉 千代子",
+        "faction": "無会派",
+        "vote": "反対"
+      }
+    ],
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_03_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第3回（3月）定例会）",
     "sourceUrls": [
       {
-        "label": "いこま市議会のうごき No.166",
+        "label": "いこま市議会のうごき No.166（令和8年6月号）議決結果（議員別賛否）",
         "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000039/39888/r08_06.pdf"
       }
     ],
@@ -266,12 +586,21 @@
     "result": "原案可決",
     "resultDetail": "公式議決結果一覧で「原案可決」と公表。全会一致（いこま市議会のうごき No.166（令和8年6月号） 議決結果）",
     "summary": "令和8年第3回（3月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。",
-    "detail": "",
+    "detail": "何が問われたか：令和7年度国民健康保険特別会計補正予算（第3回）で、歳入歳出それぞれ8,206万4,000円を追加し、総額を102億9,853万円とすることが議案書に示された（3月定例会議案書）。質疑の要旨は議会報No.166に掲載されていない。結果：全会一致で原案可決した（同号議決結果）。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_03_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第3回（3月）定例会）",
-    "sourceUrls": [],
+    "sourceUrls": [
+      {
+        "label": "令和8年第3回（3月）定例会議案書（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000040/40499/260301.pdf"
+      },
+      {
+        "label": "いこま市議会のうごき No.166（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000039/39888/r08_06.pdf"
+      }
+    ],
     "sortOrder": 15
   },
   {
@@ -283,12 +612,25 @@
     "result": "原案可決",
     "resultDetail": "公式議決結果一覧で「原案可決」と公表。全会一致（いこま市議会のうごき No.166（令和8年6月号） 議決結果）",
     "summary": "令和8年第3回（3月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。",
-    "detail": "",
+    "detail": "何が問われたか：令和7年度病院事業会計補正予算（第2回）で、生駒市立病院施設整備事業（6階東病棟整備事業）の継続費総額を7億2,000万円から9億4,413万4,000円に改め、企業債の限度額を3億2,440万円とすることが議案書に示された（3月定例会議案書）。質疑の要旨は議会報No.166に掲載されていない。結果：予算委員会で原案可決と審査され、本会議でも全会一致で原案可決した（3月定例会本会議資料・同号議決結果）。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_03_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第3回（3月）定例会）",
-    "sourceUrls": [],
+    "sourceUrls": [
+      {
+        "label": "令和8年第3回（3月）定例会議案書（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000040/40499/260301.pdf"
+      },
+      {
+        "label": "令和8年第3回（3月）定例会本会議資料（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080324_honkaigi_shiryou1.pdf"
+      },
+      {
+        "label": "いこま市議会のうごき No.166（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000039/39888/r08_06.pdf"
+      }
+    ],
     "sortOrder": 16
   },
   {
@@ -300,12 +642,25 @@
     "result": "原案可決",
     "resultDetail": "公式議決結果一覧で「原案可決」と公表。全会一致（いこま市議会のうごき No.166（令和8年6月号） 議決結果）",
     "summary": "令和8年第3回（3月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。",
-    "detail": "",
+    "detail": "何が問われたか：生駒市行政手続条例の改正で、不利益処分の名宛人となるべき者への通知を公示の方法による場合の手続きを定め、公示事項を不特定多数の者が閲覧できる状態に置くとともに掲示場への掲示または電子計算機の映像面表示の閲覧措置をとり、措置開始から2週間経過で通知が到達したものとみなす規定等が議案書に示された。施行日は令和8年5月21日とされた。質疑の要旨は議会報No.166に掲載されていない。結果：企画総務委員会で原案可決と審査され、本会議でも全会一致で原案可決した（3月定例会本会議資料・同号議決結果）。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_03_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第3回（3月）定例会）",
-    "sourceUrls": [],
+    "sourceUrls": [
+      {
+        "label": "令和8年第3回（3月）定例会議案書（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000040/40499/260301.pdf"
+      },
+      {
+        "label": "令和8年第3回（3月）定例会本会議資料（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080324_honkaigi_shiryou1.pdf"
+      },
+      {
+        "label": "いこま市議会のうごき No.166（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000039/39888/r08_06.pdf"
+      }
+    ],
     "sortOrder": 17
   },
   {
@@ -317,12 +672,25 @@
     "result": "原案可決",
     "resultDetail": "公式議決結果一覧で「原案可決」と公表。全会一致（いこま市議会のうごき No.166（令和8年6月号） 議決結果）",
     "summary": "令和8年第3回（3月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。",
-    "detail": "",
+    "detail": "何が問われたか：生駒市法令遵守推進条例の改正で、目的に不当要求行為への適切な対応と職員の良好な職場環境の形成を加え、何人も職員に対して不当要求行為をしてはならないとする規定を新設し、不当要求行為への措置について委員会へ諮問できる仕組み等を定めることが議案書に示された。施行日は令和8年4月1日とされた。質疑の要旨は議会報No.166に掲載されていない。結果：企画総務委員会で原案可決と審査され、本会議でも全会一致で原案可決した（3月定例会本会議資料・同号議決結果）。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_03_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第3回（3月）定例会）",
-    "sourceUrls": [],
+    "sourceUrls": [
+      {
+        "label": "令和8年第3回（3月）定例会議案書（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000040/40499/260301.pdf"
+      },
+      {
+        "label": "令和8年第3回（3月）定例会本会議資料（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080324_honkaigi_shiryou1.pdf"
+      },
+      {
+        "label": "いこま市議会のうごき No.166（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000039/39888/r08_06.pdf"
+      }
+    ],
     "sortOrder": 18
   },
   {
@@ -334,12 +702,21 @@
     "result": "原案可決",
     "resultDetail": "公式議決結果一覧で「原案可決」と公表。全会一致（いこま市議会のうごき No.166（令和8年6月号） 議決結果）",
     "summary": "令和8年第3回（3月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。",
-    "detail": "",
+    "detail": "何が問われたか：生駒市監査委員条例、生駒市長等の損害賠償責任の一部免責に関する条例、生駒市下水道事業の設置等に関する条例、生駒市病院事業の設置等に関する条例について、引用する地方自治法の条項番号を改める改正が議案書に示された。施行日は令和8年9月24日とされた。質疑の要旨は議会報No.166に掲載されていない。結果：全会一致で原案可決した（同号議決結果）。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_03_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第3回（3月）定例会）",
-    "sourceUrls": [],
+    "sourceUrls": [
+      {
+        "label": "令和8年第3回（3月）定例会議案書（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000040/40499/260301.pdf"
+      },
+      {
+        "label": "いこま市議会のうごき No.166（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000039/39888/r08_06.pdf"
+      }
+    ],
     "sortOrder": 19
   },
   {
@@ -351,12 +728,25 @@
     "result": "原案可決",
     "resultDetail": "公式議決結果一覧で「原案可決」と公表。全会一致（いこま市議会のうごき No.166（令和8年6月号） 議決結果）",
     "summary": "令和8年第3回（3月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。",
-    "detail": "",
+    "detail": "何が問われたか：生駒市職員定数条例の改正で、定数を定める表中の597人を587人に、144人を154人に改めることが議案書に示された。施行日は令和8年4月1日とされた。質疑の要旨は議会報No.166に掲載されていない。結果：企画総務委員会で原案可決と審査され、本会議でも全会一致で原案可決した（3月定例会本会議資料・同号議決結果）。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_03_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第3回（3月）定例会）",
-    "sourceUrls": [],
+    "sourceUrls": [
+      {
+        "label": "令和8年第3回（3月）定例会議案書（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000040/40499/260301.pdf"
+      },
+      {
+        "label": "令和8年第3回（3月）定例会本会議資料（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080324_honkaigi_shiryou1.pdf"
+      },
+      {
+        "label": "いこま市議会のうごき No.166（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000039/39888/r08_06.pdf"
+      }
+    ],
     "sortOrder": 20
   },
   {
@@ -368,12 +758,25 @@
     "result": "原案可決",
     "resultDetail": "公式議決結果一覧で「原案可決」と公表。全会一致（いこま市議会のうごき No.166（令和8年6月号） 議決結果）",
     "summary": "令和8年第3回（3月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。",
-    "detail": "",
+    "detail": "何が問われたか：職員の勤務時間・休暇等に関する条例と一般職の職員の給与に関する条例の改正で、職員の申告を考慮して週休日のほかに勤務時間を割り振らない日を設けることができる仕組みや、休憩時間の基準の別段の定め、関連する給与条例等の読み替えが議案書に示された。施行日は令和8年4月1日とされた。質疑の要旨は議会報No.166に掲載されていない。結果：企画総務委員会で原案可決と審査され、本会議でも全会一致で原案可決した（3月定例会本会議資料・同号議決結果）。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_03_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第3回（3月）定例会）",
-    "sourceUrls": [],
+    "sourceUrls": [
+      {
+        "label": "令和8年第3回（3月）定例会議案書（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000040/40499/260301.pdf"
+      },
+      {
+        "label": "令和8年第3回（3月）定例会本会議資料（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080324_honkaigi_shiryou1.pdf"
+      },
+      {
+        "label": "いこま市議会のうごき No.166（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000039/39888/r08_06.pdf"
+      }
+    ],
     "sortOrder": 21
   },
   {
@@ -385,12 +788,25 @@
     "result": "原案可決",
     "resultDetail": "公式議決結果一覧で「原案可決」と公表。全会一致（いこま市議会のうごき No.166（令和8年6月号） 議決結果）",
     "summary": "令和8年第3回（3月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。",
-    "detail": "",
+    "detail": "何が問われたか：一般職の職員の給与に関する条例と会計年度任用職員の給与及び費用弁償に関する条例の改正で、通勤手当について自動車等の使用距離区分に応じた額の上限を支給単位期間につき6万7,900円とすること、駐車場等を利用する職員への通勤手当（1月当たり5,000円を超えない範囲）を定めること、会計年度任用職員の給料表（別表第1）を改めることが議案書に示された。施行日は令和8年4月1日とされた。質疑の要旨は議会報No.166に掲載されていない。結果：企画総務委員会で原案可決と審査され、本会議でも全会一致で原案可決した（3月定例会本会議資料・同号議決結果）。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_03_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第3回（3月）定例会）",
-    "sourceUrls": [],
+    "sourceUrls": [
+      {
+        "label": "令和8年第3回（3月）定例会議案書（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000040/40499/260301.pdf"
+      },
+      {
+        "label": "令和8年第3回（3月）定例会本会議資料（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080324_honkaigi_shiryou1.pdf"
+      },
+      {
+        "label": "いこま市議会のうごき No.166（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000039/39888/r08_06.pdf"
+      }
+    ],
     "sortOrder": 22
   },
   {
@@ -402,12 +818,25 @@
     "result": "原案可決",
     "resultDetail": "公式議決結果一覧で「原案可決」と公表。全会一致（いこま市議会のうごき No.166（令和8年6月号） 議決結果）",
     "summary": "令和8年第3回（3月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。",
-    "detail": "",
+    "detail": "何が問われたか：生駒市会計年度任用職員の給与及び費用弁償に関する条例の改正で、別表第3及び別表第4中の「2級59号給」を「2級125号給」に改めることが議案書に示された。施行日は令和8年4月1日とされた。質疑の要旨は議会報No.166に掲載されていない。結果：厚生文教委員会で原案可決と審査され、本会議でも全会一致で原案可決した（3月定例会本会議資料・同号議決結果）。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_03_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第3回（3月）定例会）",
-    "sourceUrls": [],
+    "sourceUrls": [
+      {
+        "label": "令和8年第3回（3月）定例会議案書（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000040/40499/260301.pdf"
+      },
+      {
+        "label": "令和8年第3回（3月）定例会本会議資料（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9274/R080324_honkaigi_shiryou1.pdf"
+      },
+      {
+        "label": "いこま市議会のうごき No.166（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000039/39888/r08_06.pdf"
+      }
+    ],
     "sortOrder": 23
   },
   {
@@ -419,12 +848,21 @@
     "result": "原案可決",
     "resultDetail": "公式議決結果一覧で「原案可決」と公表。全会一致（いこま市議会のうごき No.166（令和8年6月号） 議決結果）",
     "summary": "令和8年第3回（3月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。",
-    "detail": "",
+    "detail": "何が問われたか：生駒市国民健康保険税条例の改正で、第2条第2項ただし書の65万円を66万円に、同条第3項ただし書の24万円を26万円に改めることが議案書に示された。施行日は令和8年4月1日で、令和8年度以後の年度分の国民健康保険税に適用するとされた。質疑の要旨は議会報No.166に掲載されていない。結果：全会一致で原案可決した（同号議決結果）。",
     "factionVotes": null,
     "memberVotes": null,
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_03_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第3回（3月）定例会）",
-    "sourceUrls": [],
+    "sourceUrls": [
+      {
+        "label": "令和8年第3回（3月）定例会議案書（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000040/40499/260301.pdf"
+      },
+      {
+        "label": "いこま市議会のうごき No.166（PDF）",
+        "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000039/39888/r08_06.pdf"
+      }
+    ],
     "sortOrder": 24
   },
   {
@@ -1373,16 +1811,127 @@
     "category": "議案",
     "title": "令和8年度生駒市一般会計補正予算（第4回）",
     "result": "原案可決",
-    "resultDetail": "公式議決結果一覧で「原案可決」と公表",
-    "summary": "令和8年第6回（9月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。議員別の賛否は議会報『いこま市議会のうごき』の「議決結果」に公表されています（下の公式資料リンク参照）。",
+    "resultDetail": "公式議決結果一覧で「原案可決」と公表。賛成15・反対6（いこま市議会のうごき No.168（令和8年12月号）議決結果、議長を除く）",
+    "summary": "令和8年第6回（9月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。",
     "detail": "何が問われたか：令和8年度一般会計補正予算（第4回）（歳入歳出に22億7,605万4,000円を追加）について、都市計画事業基金への積立金（1億9,378万4,000円）を削除する修正案が予算委員会に提出された（いこま市議会のうごきNo.168）。補正の主な内容として、豪雨災害にともなう道路・河川・農地災害復旧事業費、水道基本料金を1カ月分減免するための県広域水道企業団への補助金、生駒南中学校校舎解体工事に係る経費などが同号に示された。反対・慎重側の主張：同号の反対討論要旨では、都市計画税の余剰金を基金に積み立てることの必要性・合理性が十分確認できないこと、債務負担行為は単年度で完結するのが原則であること、水道基本料金減免の費用対効果や水道広域化による効率化の考え方との整合などが指摘された。結果：予算委員会・本会議とも修正案は否決され、原案が賛成多数で可決した（同号）。",
     "factionVotes": null,
-    "memberVotes": null,
+    "memberVotes": [
+      {
+        "member": "浜田 佳資",
+        "faction": "日本共産党",
+        "vote": "反対"
+      },
+      {
+        "member": "竹内 ひろみ",
+        "faction": "日本共産党",
+        "vote": "反対"
+      },
+      {
+        "member": "惠比須 幹夫",
+        "faction": "生駒市議会公明党",
+        "vote": "賛成"
+      },
+      {
+        "member": "成田 智樹",
+        "faction": "生駒市議会公明党",
+        "vote": "賛成"
+      },
+      {
+        "member": "山下 一哉",
+        "faction": "生駒市議会公明党",
+        "vote": "賛成"
+      },
+      {
+        "member": "芦谷 真治",
+        "faction": "無会派",
+        "vote": "賛成"
+      },
+      {
+        "member": "辰巳 綾子",
+        "faction": "日本維新の会",
+        "vote": "反対"
+      },
+      {
+        "member": "白本 和久",
+        "faction": "絆",
+        "vote": "賛成"
+      },
+      {
+        "member": "吉村 善明",
+        "faction": "絆",
+        "vote": "賛成"
+      },
+      {
+        "member": "片山 誠也",
+        "faction": "絆",
+        "vote": "議長のため採決に加わらず"
+      },
+      {
+        "member": "改正 大祐",
+        "faction": "絆",
+        "vote": "賛成"
+      },
+      {
+        "member": "森 雄亮",
+        "faction": "絆",
+        "vote": "賛成"
+      },
+      {
+        "member": "橋本 宏淳",
+        "faction": "絆",
+        "vote": "賛成"
+      },
+      {
+        "member": "福中 眞美",
+        "faction": "新風",
+        "vote": "反対"
+      },
+      {
+        "member": "伊木 まり子",
+        "faction": "無会派",
+        "vote": "賛成"
+      },
+      {
+        "member": "塩見 牧子",
+        "faction": "新風",
+        "vote": "反対"
+      },
+      {
+        "member": "神山 さとし",
+        "faction": "新風",
+        "vote": "反対"
+      },
+      {
+        "member": "加藤 裕美",
+        "faction": "新風",
+        "vote": "賛成"
+      },
+      {
+        "member": "中嶋 宏明",
+        "faction": "緑生",
+        "vote": "賛成"
+      },
+      {
+        "member": "中尾 節子",
+        "faction": "緑生",
+        "vote": "賛成"
+      },
+      {
+        "member": "梶井 憲子",
+        "faction": "緑生",
+        "vote": "賛成"
+      },
+      {
+        "member": "髙杉 千代子",
+        "faction": "無会派",
+        "vote": "賛成"
+      }
+    ],
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_06_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第6回（9月）定例会）",
     "sourceUrls": [
       {
-        "label": "いこま市議会のうごき No.168",
+        "label": "いこま市議会のうごき No.168（令和8年12月号）議決結果（議員別賛否）",
         "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9264/r08_12.pdf"
       }
     ],
@@ -1497,16 +2046,127 @@
     "category": "議案",
     "title": "生駒市都市計画事業基金条例の制定について",
     "result": "原案可決",
-    "resultDetail": "公式議決結果一覧で「原案可決」と公表",
-    "summary": "令和8年第6回（9月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。議員別の賛否は議会報『いこま市議会のうごき』の「議決結果」に公表されています（下の公式資料リンク参照）。",
+    "resultDetail": "公式議決結果一覧で「原案可決」と公表。賛成14・反対7（いこま市議会のうごき No.168（令和8年12月号）議決結果、議長を除く）",
+    "summary": "令和8年第6回（9月）定例会に提出され、公式議決結果一覧で「原案可決」と公表されています。",
     "detail": "何が問われたか：都市計画税の歳入が都市計画事業への充当額を上回り余剰金が生じたことから、今後実施される都市計画事業へ充当できるよう新たに都市計画事業基金を創設する条例案が審議された（いこま市議会のうごきNo.168）。同号では令和7年度決算における都市計画税の充当状況と基金への積立額（1億9,378万4,000円）が示された。反対・慎重側の主張：同号の反対討論要旨では、目的税である都市計画税の余剰が数年にわたり続くのであれば税率見直しや市民負担軽減も検討すべきこと、将来の事業に備えて基金に留保する前提として具体的な財政計画が示されていないこと、何のために・いつ・幾ら必要なのかが不明確であることなどが指摘された。結果：賛成多数で可決した（同号議決結果では賛否が分かれた議案として掲載）。",
     "factionVotes": null,
-    "memberVotes": null,
+    "memberVotes": [
+      {
+        "member": "浜田 佳資",
+        "faction": "日本共産党",
+        "vote": "反対"
+      },
+      {
+        "member": "竹内 ひろみ",
+        "faction": "日本共産党",
+        "vote": "反対"
+      },
+      {
+        "member": "惠比須 幹夫",
+        "faction": "生駒市議会公明党",
+        "vote": "賛成"
+      },
+      {
+        "member": "成田 智樹",
+        "faction": "生駒市議会公明党",
+        "vote": "賛成"
+      },
+      {
+        "member": "山下 一哉",
+        "faction": "生駒市議会公明党",
+        "vote": "賛成"
+      },
+      {
+        "member": "芦谷 真治",
+        "faction": "無会派",
+        "vote": "賛成"
+      },
+      {
+        "member": "辰巳 綾子",
+        "faction": "日本維新の会",
+        "vote": "反対"
+      },
+      {
+        "member": "白本 和久",
+        "faction": "絆",
+        "vote": "賛成"
+      },
+      {
+        "member": "吉村 善明",
+        "faction": "絆",
+        "vote": "賛成"
+      },
+      {
+        "member": "片山 誠也",
+        "faction": "絆",
+        "vote": "議長のため採決に加わらず"
+      },
+      {
+        "member": "改正 大祐",
+        "faction": "絆",
+        "vote": "賛成"
+      },
+      {
+        "member": "森 雄亮",
+        "faction": "絆",
+        "vote": "賛成"
+      },
+      {
+        "member": "橋本 宏淳",
+        "faction": "絆",
+        "vote": "賛成"
+      },
+      {
+        "member": "福中 眞美",
+        "faction": "新風",
+        "vote": "反対"
+      },
+      {
+        "member": "伊木 まり子",
+        "faction": "無会派",
+        "vote": "賛成"
+      },
+      {
+        "member": "塩見 牧子",
+        "faction": "新風",
+        "vote": "反対"
+      },
+      {
+        "member": "神山 さとし",
+        "faction": "新風",
+        "vote": "反対"
+      },
+      {
+        "member": "加藤 裕美",
+        "faction": "新風",
+        "vote": "反対"
+      },
+      {
+        "member": "中嶋 宏明",
+        "faction": "緑生",
+        "vote": "賛成"
+      },
+      {
+        "member": "中尾 節子",
+        "faction": "緑生",
+        "vote": "賛成"
+      },
+      {
+        "member": "梶井 憲子",
+        "faction": "緑生",
+        "vote": "賛成"
+      },
+      {
+        "member": "髙杉 千代子",
+        "faction": "無会派",
+        "vote": "賛成"
+      }
+    ],
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_06_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第6回（9月）定例会）",
     "sourceUrls": [
       {
-        "label": "いこま市議会のうごき No.168",
+        "label": "いこま市議会のうごき No.168（令和8年12月号）議決結果（議員別賛否）",
         "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9264/r08_12.pdf"
       }
     ],
@@ -1757,16 +2417,127 @@
     "category": "議案",
     "title": "令和7年度生駒市一般会計決算の認定について",
     "result": "不認定",
-    "resultDetail": "公式議決結果一覧で「不認定」と公表",
-    "summary": "令和8年第6回（9月）定例会に提出され、公式議決結果一覧で「不認定」と公表されています。議員別の賛否は議会報『いこま市議会のうごき』の「議決結果」に公表されています（下の公式資料リンク参照）。",
+    "resultDetail": "公式議決結果一覧で「不認定」と公表。賛成9・反対12（いこま市議会のうごき No.168（令和8年12月号）議決結果、議長を除く）",
+    "summary": "令和8年第6回（9月）定例会に提出され、公式議決結果一覧で「不認定」と公表されています。",
     "detail": "何が問われたか：令和7年度一般会計決算（歳入493億8,000万円、歳出473億4,000万円と同号に表示）の認定が、決算審査特別委員会を3日間にわたり開催して審査された（いこま市議会のうごきNo.168）。賛成側の主張：同号の賛成討論要旨では、決算の数字は健全であること、公共施設の集約化・複合化や教育環境の充実への取組、市民生活を支える施策などが評価された。反対側の主張：同号の反対討論要旨では、生駒南小・中学校整備事業や学研北生駒駅中心地区まちづくり推進事業など大型事業の進め方、将来世代への負担、財政マネジメントや説明責任、市民や議会への情報提供の在り方などに課題があると指摘された。結果：本会議で賛成少数となり不認定となった（同号）。他の会計決算（公共施設整備基金・介護保険・国民健康保険・後期高齢者医療・下水道・病院）は全会一致として別掲され認定された（同号議決結果）。",
     "factionVotes": null,
-    "memberVotes": null,
+    "memberVotes": [
+      {
+        "member": "浜田 佳資",
+        "faction": "日本共産党",
+        "vote": "反対"
+      },
+      {
+        "member": "竹内 ひろみ",
+        "faction": "日本共産党",
+        "vote": "反対"
+      },
+      {
+        "member": "惠比須 幹夫",
+        "faction": "生駒市議会公明党",
+        "vote": "賛成"
+      },
+      {
+        "member": "成田 智樹",
+        "faction": "生駒市議会公明党",
+        "vote": "賛成"
+      },
+      {
+        "member": "山下 一哉",
+        "faction": "生駒市議会公明党",
+        "vote": "賛成"
+      },
+      {
+        "member": "芦谷 真治",
+        "faction": "無会派",
+        "vote": "反対"
+      },
+      {
+        "member": "辰巳 綾子",
+        "faction": "日本維新の会",
+        "vote": "反対"
+      },
+      {
+        "member": "白本 和久",
+        "faction": "絆",
+        "vote": "賛成"
+      },
+      {
+        "member": "吉村 善明",
+        "faction": "絆",
+        "vote": "反対"
+      },
+      {
+        "member": "片山 誠也",
+        "faction": "絆",
+        "vote": "議長のため採決に加わらず"
+      },
+      {
+        "member": "改正 大祐",
+        "faction": "絆",
+        "vote": "反対"
+      },
+      {
+        "member": "森 雄亮",
+        "faction": "絆",
+        "vote": "賛成"
+      },
+      {
+        "member": "橋本 宏淳",
+        "faction": "絆",
+        "vote": "反対"
+      },
+      {
+        "member": "福中 眞美",
+        "faction": "新風",
+        "vote": "反対"
+      },
+      {
+        "member": "伊木 まり子",
+        "faction": "無会派",
+        "vote": "反対"
+      },
+      {
+        "member": "塩見 牧子",
+        "faction": "新風",
+        "vote": "反対"
+      },
+      {
+        "member": "神山 さとし",
+        "faction": "新風",
+        "vote": "反対"
+      },
+      {
+        "member": "加藤 裕美",
+        "faction": "新風",
+        "vote": "反対"
+      },
+      {
+        "member": "中嶋 宏明",
+        "faction": "緑生",
+        "vote": "賛成"
+      },
+      {
+        "member": "中尾 節子",
+        "faction": "緑生",
+        "vote": "賛成"
+      },
+      {
+        "member": "梶井 憲子",
+        "faction": "緑生",
+        "vote": "賛成"
+      },
+      {
+        "member": "髙杉 千代子",
+        "faction": "無会派",
+        "vote": "賛成"
+      }
+    ],
     "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_06_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第6回（9月）定例会）",
     "sourceUrls": [
       {
-        "label": "いこま市議会のうごき No.168",
+        "label": "いこま市議会のうごき No.168（令和8年12月号）議決結果（議員別賛否）",
         "url": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9264/r08_12.pdf"
       }
     ],
@@ -2089,14 +2860,14 @@
     "number": "議案第84号",
     "category": "議案",
     "title": "令和8年度生駒市一般会計補正予算（第5回）",
-    "result": "採決予定・未公表",
-    "resultDetail": "12月定例会は会期中（12月2日〜21日）。2026年12月18日時点で公式議決結果は未公表",
-    "summary": "令和8年第7回（12月）定例会に提出された議案です。会期中のため採決結果はまだ公表されていません。推測では書かず、公表され次第更新します。",
+    "result": "原案可決",
+    "resultDetail": "公式議決結果一覧（令和8年12月21日議決分）で「原案可決」と公表",
+    "summary": "令和8年第7回（12月）定例会に提出され、2026年12月21日に議決され、公式議決結果一覧で「原案可決」と公表されています。議員別賛否と質疑・討論の要旨は、議会報次号・会議録が未公表のため掲載していません。",
     "detail": "",
     "factionVotes": null,
     "memberVotes": null,
-    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_002.pdf",
+    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 113
   },
@@ -2106,14 +2877,14 @@
     "number": "議案第85号",
     "category": "議案",
     "title": "令和8年度生駒市介護保険特別会計補正予算（第2回）",
-    "result": "採決予定・未公表",
-    "resultDetail": "12月定例会は会期中（12月2日〜21日）。2026年12月18日時点で公式議決結果は未公表",
-    "summary": "令和8年第7回（12月）定例会に提出された議案です。会期中のため採決結果はまだ公表されていません。推測では書かず、公表され次第更新します。",
+    "result": "原案可決",
+    "resultDetail": "公式議決結果一覧（令和8年12月21日議決分）で「原案可決」と公表",
+    "summary": "令和8年第7回（12月）定例会に提出され、2026年12月21日に議決され、公式議決結果一覧で「原案可決」と公表されています。議員別賛否と質疑・討論の要旨は、議会報次号・会議録が未公表のため掲載していません。",
     "detail": "",
     "factionVotes": null,
     "memberVotes": null,
-    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_002.pdf",
+    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 114
   },
@@ -2129,7 +2900,7 @@
     "detail": "",
     "factionVotes": null,
     "memberVotes": null,
-    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_001.pdf",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 115
@@ -2140,14 +2911,14 @@
     "number": "議案第87号",
     "category": "議案",
     "title": "生駒市議会の議員の議員報酬、費用弁償及び期末手当に関する条例等の一部を改正する条例の制定について",
-    "result": "採決予定・未公表",
-    "resultDetail": "12月定例会は会期中（12月2日〜21日）。2026年12月18日時点で公式議決結果は未公表",
-    "summary": "令和8年第7回（12月）定例会に提出された議案です。会期中のため採決結果はまだ公表されていません。推測では書かず、公表され次第更新します。",
+    "result": "原案可決",
+    "resultDetail": "公式議決結果一覧（令和8年12月21日議決分）で「原案可決」と公表",
+    "summary": "令和8年第7回（12月）定例会に提出され、2026年12月21日に議決され、公式議決結果一覧で「原案可決」と公表されています。議員別賛否と質疑・討論の要旨は、議会報次号・会議録が未公表のため掲載していません。",
     "detail": "",
     "factionVotes": null,
     "memberVotes": null,
-    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_002.pdf",
+    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 116
   },
@@ -2157,14 +2928,14 @@
     "number": "議案第88号",
     "category": "議案",
     "title": "生駒市の特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例の制定について",
-    "result": "採決予定・未公表",
-    "resultDetail": "12月定例会は会期中（12月2日〜21日）。2026年12月18日時点で公式議決結果は未公表",
-    "summary": "令和8年第7回（12月）定例会に提出された議案です。会期中のため採決結果はまだ公表されていません。推測では書かず、公表され次第更新します。",
+    "result": "原案可決",
+    "resultDetail": "公式議決結果一覧（令和8年12月21日議決分）で「原案可決」と公表",
+    "summary": "令和8年第7回（12月）定例会に提出され、2026年12月21日に議決され、公式議決結果一覧で「原案可決」と公表されています。議員別賛否と質疑・討論の要旨は、議会報次号・会議録が未公表のため掲載していません。",
     "detail": "",
     "factionVotes": null,
     "memberVotes": null,
-    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_002.pdf",
+    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 117
   },
@@ -2174,14 +2945,14 @@
     "number": "議案第89号",
     "category": "議案",
     "title": "生駒市の一般職の職員の給与に関する条例等の一部を改正する条例の制定について",
-    "result": "採決予定・未公表",
-    "resultDetail": "12月定例会は会期中（12月2日〜21日）。2026年12月18日時点で公式議決結果は未公表",
-    "summary": "令和8年第7回（12月）定例会に提出された議案です。会期中のため採決結果はまだ公表されていません。推測では書かず、公表され次第更新します。",
+    "result": "原案可決",
+    "resultDetail": "公式議決結果一覧（令和8年12月21日議決分）で「原案可決」と公表",
+    "summary": "令和8年第7回（12月）定例会に提出され、2026年12月21日に議決され、公式議決結果一覧で「原案可決」と公表されています。議員別賛否と質疑・討論の要旨は、議会報次号・会議録が未公表のため掲載していません。",
     "detail": "",
     "factionVotes": null,
     "memberVotes": null,
-    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_002.pdf",
+    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 118
   },
@@ -2191,14 +2962,14 @@
     "number": "議案第90号",
     "category": "議案",
     "title": "生駒市立学校設置条例の一部を改正する条例の制定について",
-    "result": "採決予定・未公表",
-    "resultDetail": "12月定例会は会期中（12月2日〜21日）。2026年12月18日時点で公式議決結果は未公表",
-    "summary": "令和8年第7回（12月）定例会に提出された議案です。会期中のため採決結果はまだ公表されていません。推測では書かず、公表され次第更新します。",
+    "result": "原案可決",
+    "resultDetail": "公式議決結果一覧（令和8年12月21日議決分）で「原案可決」と公表",
+    "summary": "令和8年第7回（12月）定例会に提出され、2026年12月21日に議決され、公式議決結果一覧で「原案可決」と公表されています。議員別賛否と質疑・討論の要旨は、議会報次号・会議録が未公表のため掲載していません。",
     "detail": "",
     "factionVotes": null,
     "memberVotes": null,
-    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_002.pdf",
+    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 119
   },
@@ -2208,14 +2979,14 @@
     "number": "議案第91号",
     "category": "議案",
     "title": "生駒市人権擁護に関する条例の制定について",
-    "result": "採決予定・未公表",
-    "resultDetail": "12月定例会は会期中（12月2日〜21日）。2026年12月18日時点で公式議決結果は未公表",
-    "summary": "令和8年第7回（12月）定例会に提出された議案です。会期中のため採決結果はまだ公表されていません。推測では書かず、公表され次第更新します。",
+    "result": "原案可決",
+    "resultDetail": "公式議決結果一覧（令和8年12月21日議決分）で「原案可決」と公表",
+    "summary": "令和8年第7回（12月）定例会に提出され、2026年12月21日に議決され、公式議決結果一覧で「原案可決」と公表されています。議員別賛否と質疑・討論の要旨は、議会報次号・会議録が未公表のため掲載していません。",
     "detail": "",
     "factionVotes": null,
     "memberVotes": null,
-    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_002.pdf",
+    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 120
   },
@@ -2231,7 +3002,7 @@
     "detail": "",
     "factionVotes": null,
     "memberVotes": null,
-    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_001.pdf",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 121
@@ -2248,7 +3019,7 @@
     "detail": "",
     "factionVotes": null,
     "memberVotes": null,
-    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_001.pdf",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 122
@@ -2259,14 +3030,14 @@
     "number": "議案第94号",
     "category": "議案",
     "title": "生駒市高山竹林園の指定管理者の指定について",
-    "result": "採決予定・未公表",
-    "resultDetail": "12月定例会は会期中（12月2日〜21日）。2026年12月18日時点で公式議決結果は未公表",
-    "summary": "令和8年第7回（12月）定例会に提出された議案です。会期中のため採決結果はまだ公表されていません。推測では書かず、公表され次第更新します。",
+    "result": "原案可決",
+    "resultDetail": "公式議決結果一覧（令和8年12月21日議決分）で「原案可決」と公表",
+    "summary": "令和8年第7回（12月）定例会に提出され、2026年12月21日に議決され、公式議決結果一覧で「原案可決」と公表されています。議員別賛否と質疑・討論の要旨は、議会報次号・会議録が未公表のため掲載していません。",
     "detail": "",
     "factionVotes": null,
     "memberVotes": null,
-    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_002.pdf",
+    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 123
   },
@@ -2276,14 +3047,14 @@
     "number": "議案第95号",
     "category": "議案",
     "title": "町の区域及び名称の変更について",
-    "result": "採決予定・未公表",
-    "resultDetail": "12月定例会は会期中（12月2日〜21日）。2026年12月18日時点で公式議決結果は未公表",
-    "summary": "令和8年第7回（12月）定例会に提出された議案です。会期中のため採決結果はまだ公表されていません。推測では書かず、公表され次第更新します。",
+    "result": "原案可決",
+    "resultDetail": "公式議決結果一覧（令和8年12月21日議決分）で「原案可決」と公表",
+    "summary": "令和8年第7回（12月）定例会に提出され、2026年12月21日に議決され、公式議決結果一覧で「原案可決」と公表されています。議員別賛否と質疑・討論の要旨は、議会報次号・会議録が未公表のため掲載していません。",
     "detail": "",
     "factionVotes": null,
     "memberVotes": null,
-    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_002.pdf",
+    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 124
   },
@@ -2299,7 +3070,7 @@
     "detail": "",
     "factionVotes": null,
     "memberVotes": null,
-    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_001.pdf",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 125
@@ -2310,14 +3081,14 @@
     "number": "議案第97号",
     "category": "議案",
     "title": "生駒南中学校校舎等解体工事請負契約の締結について",
-    "result": "採決予定・未公表",
-    "resultDetail": "12月定例会は会期中（12月2日〜21日）。2026年12月18日時点で公式議決結果は未公表",
-    "summary": "令和8年第7回（12月）定例会に提出された議案です。会期中のため採決結果はまだ公表されていません。推測では書かず、公表され次第更新します。",
+    "result": "原案可決",
+    "resultDetail": "公式議決結果一覧（令和8年12月21日議決分）で「原案可決」と公表",
+    "summary": "令和8年第7回（12月）定例会に提出され、2026年12月21日に議決され、公式議決結果一覧で「原案可決」と公表されています。議員別賛否と質疑・討論の要旨は、議会報次号・会議録が未公表のため掲載していません。",
     "detail": "",
     "factionVotes": null,
     "memberVotes": null,
-    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_002.pdf",
+    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 126
   },
@@ -2333,7 +3104,7 @@
     "detail": "",
     "factionVotes": null,
     "memberVotes": null,
-    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_001.pdf",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 127
@@ -2344,14 +3115,14 @@
     "number": "議案第99号",
     "category": "議案",
     "title": "南コミュニティセンターせせらぎ空調設備更新工事請負変更契約の締結について",
-    "result": "採決予定・未公表",
-    "resultDetail": "12月定例会は会期中（12月2日〜21日）。2026年12月18日時点で公式議決結果は未公表",
-    "summary": "令和8年第7回（12月）定例会に提出された議案です。会期中のため採決結果はまだ公表されていません。推測では書かず、公表され次第更新します。",
+    "result": "原案可決",
+    "resultDetail": "公式議決結果一覧（令和8年12月21日議決分）で「原案可決」と公表",
+    "summary": "令和8年第7回（12月）定例会に提出され、2026年12月21日に議決され、公式議決結果一覧で「原案可決」と公表されています。議員別賛否と質疑・討論の要旨は、議会報次号・会議録が未公表のため掲載していません。",
     "detail": "",
     "factionVotes": null,
     "memberVotes": null,
-    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_002.pdf",
+    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 128
   },
@@ -2361,14 +3132,14 @@
     "number": "議案第100号",
     "category": "議案",
     "title": "財産の取得の変更について",
-    "result": "採決予定・未公表",
-    "resultDetail": "12月定例会は会期中（12月2日〜21日）。2026年12月18日時点で公式議決結果は未公表",
-    "summary": "令和8年第7回（12月）定例会に提出された議案です。会期中のため採決結果はまだ公表されていません。推測では書かず、公表され次第更新します。",
+    "result": "原案可決",
+    "resultDetail": "公式議決結果一覧（令和8年12月21日議決分）で「原案可決」と公表",
+    "summary": "令和8年第7回（12月）定例会に提出され、2026年12月21日に議決され、公式議決結果一覧で「原案可決」と公表されています。議員別賛否と質疑・討論の要旨は、議会報次号・会議録が未公表のため掲載していません。",
     "detail": "",
     "factionVotes": null,
     "memberVotes": null,
-    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/0000043226.html",
-    "sourceLabel": "議案一覧ページ（令和8年第7回（12月）定例会）",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_002.pdf",
+    "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 129
   },
@@ -2384,7 +3155,7 @@
     "detail": "",
     "factionVotes": null,
     "memberVotes": null,
-    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_001.pdf",
+    "sourceUrl": "https://www.city.ikoma.lg.jp/gikai/cmsfiles/contents/0000009/9469/r08_07_002.pdf",
     "sourceLabel": "議決結果一覧（令和8年第7回（12月）定例会）",
     "sourceUrls": [],
     "sortOrder": 130

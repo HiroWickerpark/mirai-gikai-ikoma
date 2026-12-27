@@ -2,14 +2,14 @@
   "description": "議案「詳しい版」追加の進捗管理。週次更新で約20件ずつ、公式資料（議会報『いこま市議会のうごき』議事要旨・会議録）に基づく詳細を bills.json の detail に追加し、status を done にして再seedする。未公表の質疑は推測で書かない。",
   "weeklyTarget": 20,
   "total": 130,
-  "detailedDone": 13,
+  "detailedDone": 33,
   "items": [
     {
       "id": "r8-1rinji-001",
       "sessionId": "r8-1rinji",
       "number": "議案第1号",
       "title": "専決処分につき承認を求めることについて（令和7年度生駒市一般会計補正予算（第6回））",
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "r8-1rinji-002",
@@ -30,28 +30,28 @@
       "sessionId": "r8-2rinji",
       "number": "報告第1号",
       "title": "市長専決処分の報告について（損害賠償の額の決定及び和解について）",
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "r8-2rinji-002",
       "sessionId": "r8-2rinji",
       "number": "議案第4号",
       "title": "令和7年度生駒市一般会計補正予算（第8回）",
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "r8-3teirei-001",
       "sessionId": "r8-3teirei",
       "number": "報告第2号",
       "title": "市長専決処分の報告について（変更契約の締結について）",
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "r8-3teirei-002",
       "sessionId": "r8-3teirei",
       "number": "報告第3号",
       "title": "市長専決処分の報告について（変更契約の締結について）",
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "r8-3teirei-003",
@@ -65,35 +65,35 @@
       "sessionId": "r8-3teirei",
       "number": "議案第6号",
       "title": "令和8年度生駒市介護保険特別会計予算",
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "r8-3teirei-005",
       "sessionId": "r8-3teirei",
       "number": "議案第7号",
       "title": "令和8年度生駒市国民健康保険特別会計予算",
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "r8-3teirei-006",
       "sessionId": "r8-3teirei",
       "number": "議案第8号",
       "title": "令和8年度生駒市後期高齢者医療特別会計予算",
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "r8-3teirei-007",
       "sessionId": "r8-3teirei",
       "number": "議案第9号",
       "title": "令和8年度生駒市下水道事業会計予算",
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "r8-3teirei-008",
       "sessionId": "r8-3teirei",
       "number": "議案第10号",
       "title": "令和8年度生駒市病院事業会計予算",
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "r8-3teirei-009",
@@ -107,70 +107,70 @@
       "sessionId": "r8-3teirei",
       "number": "議案第12号",
       "title": "令和7年度生駒市国民健康保険特別会計補正予算（第3回）",
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "r8-3teirei-011",
       "sessionId": "r8-3teirei",
       "number": "議案第13号",
       "title": "令和7年度生駒市病院事業会計補正予算（第2回）",
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "r8-3teirei-012",
       "sessionId": "r8-3teirei",
       "number": "議案第14号",
       "title": "生駒市行政手続条例の一部を改正する条例の制定について",
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "r8-3teirei-013",
       "sessionId": "r8-3teirei",
       "number": "議案第15号",
       "title": "生駒市法令遵守推進条例の一部を改正する条例の制定について",
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "r8-3teirei-014",
       "sessionId": "r8-3teirei",
       "number": "議案第16号",
       "title": "生駒市監査委員条例等の一部を改正する条例の制定について",
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "r8-3teirei-015",
       "sessionId": "r8-3teirei",
       "number": "議案第17号",
       "title": "生駒市職員定数条例の一部を改正する条例の制定について",
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "r8-3teirei-016",
       "sessionId": "r8-3teirei",
       "number": "議案第18号",
       "title": "生駒市職員の勤務時間、休暇等に関する条例及び生駒市の一般職の職員の給与に関する条例の一部を改正する条例の制定について",
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "r8-3teirei-017",
       "sessionId": "r8-3teirei",
       "number": "議案第19号",
       "title": "生駒市の一般職の職員の給与に関する条例及び生駒市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "r8-3teirei-018",
       "sessionId": "r8-3teirei",
       "number": "議案第20号",
       "title": "生駒市会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "r8-3teirei-019",
       "sessionId": "r8-3teirei",
       "number": "議案第21号",
       "title": "生駒市国民健康保険税条例の一部を改正する条例の制定について",
-      "status": "pending"
+      "status": "done"
     },
     {
       "id": "r8-3teirei-020",

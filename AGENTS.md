@@ -13,7 +13,7 @@
 - `pnpm install` / `pnpm dev` / `pnpm lint` / `pnpm typecheck` / `pnpm test`
 - ローカルビルド確認: `ALLOW_JSON_FALLBACK=1 pnpm build`
 - データ検証: `pnpm seed:dry-run`、投入: `DATABASE_URL=... pnpm seed`
-- push / PR 作成はユーザーの指示がある場合のみ行う。
+- push / PR 作成は原則ユーザーの指示がある場合のみ行う。ただし週次更新チェック（公式サイト確認・データ更新・詳しい版追加・フッター日付更新・snapshot push・デプロイ確認）はユーザーの確定済み標準として事前承認されており、毎回の確認なしに実行する。
 
 ## コーディング規約
 
